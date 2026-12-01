@@ -1,0 +1,174 @@
+{
+  "regions": [
+    {
+      "region_id": "1",
+      "key": "ALSACE",
+      "name": "Alsace"
+    },
+    {
+      "region_id": "2",
+      "key": "AQUITAINE",
+      "name": "Aquitaine"
+    },
+    {
+      "region_id": "3",
+      "key": "AUVERGNE",
+      "name": "Auvergne"
+    },
+    {
+      "region_id": "30",
+      "key": "AUVERGNE_RHONE_ALPES",
+      "name": "Auvergne-Rhône-Alpes"
+    },
+    {
+      "region_id": "4",
+      "key": "BASSE_NORMANDIE",
+      "name": "Basse-Normandie"
+    },
+    {
+      "region_id": "5",
+      "key": "BOURGOGNE",
+      "name": "Bourgogne"
+    },
+    {
+      "region_id": "31",
+      "key": "BOURGOGNE_FRANCHE_COMTE",
+      "name": "Bourgogne-Franche-Comté"
+    },
+    {
+      "region_id": "6",
+      "key": "BRETAGNE",
+      "name": "Bretagne"
+    },
+    {
+      "region_id": "7",
+      "key": "CENTRE",
+      "name": "Centre"
+    },
+    {
+      "region_id": "37",
+      "key": "CENTRE_VAL_DE_LOIRE",
+      "name": "Centre-Val de Loire"
+    },
+    {
+      "region_id": "8",
+      "key": "CHAMPAGNE_ARDENNE",
+      "name": "Champagne-Ardenne"
+    },
+    {
+      "region_id": "9",
+      "key": "CORSE",
+      "name": "Corse"
+    },
+    {
+      "region_id": "10",
+      "key": "FRANCHE_COMTE",
+      "name": "Franche-Comté"
+    },
+    {
+      "region_id": "33",
+      "key": "GRAND_EST",
+      "name": "Grand Est"
+    },
+    {
+      "region_id": "23",
+      "key": "GUADELOUPE",
+      "name": "Guadeloupe"
+    },
+    {
+      "region_id": "25",
+      "key": "GUYANE",
+      "name": "Guyane"
+    },
+    {
+      "region_id": "11",
+      "key": "HAUTE_NORMANDIE",
+      "name": "Haute-Normandie"
+    },
+    {
+      "region_id": "32",
+      "key": "HAUTS_DE_FRANCE",
+      "name": "Hauts-de-France"
+    },
+    {
+      "region_id": "12",
+      "key": "ILE_DE_FRANCE",
+      "name": "Ile-de-France"
+    },
+    {
+      "region_id": "13",
+      "key": "LANGUEDOC_ROUSSILLON",
+      "name": "Languedoc-Roussillon"
+    },
+    {
+      "region_id": "14",
+      "key": "LIMOUSIN",
+      "name": "Limousin"
+    },
+    {
+      "region_id": "15",
+      "key": "LORRAINE",
+      "name": "Lorraine"
+    },
+    {
+      "region_id": "24",
+      "key": "MARTINIQUE",
+      "name": "Martinique"
+    },
+    {
+      "region_id": "16",
+      "key": "MIDI_PYRENEES",
+      "name": "Midi-Pyrénées"
+    },
+    {
+      "region_id": "17",
+      "key": "NORD_PAS_DE_CALAIS",
+      "name": "Nord-Pas-de-Calais"
+    },
+    {
+      "region_id": "34",
+      "key": "NORMANDIE",
+      "name": "Normandie"
+    },
+    {
+      "region_id": "35",
+      "key": "NOUVELLE_AQUITAINE",
+      "name": "Nouvelle-Aquitaine"
+    },
+    {
+      "region_id": "36",
+      "key": "OCCITANIE",
+      "name": "Occitanie"
+    },
+    {
+      "region_id": "18",
+      "key": "PAYS_DE_LA_LOIRE",
+      "name": "Pays de la Loire"
+    },
+    {
+      "region_id": "19",
+      "key": "PICARDIE",
+      "name": "Picardie"
+    },
+    {
+      "region_id": "20",
+      "key": "POITOU_CHARENTES",
+      "name": "Poitou-Charentes"
+    },
+    {
+      "region_id": "21",
+      "key": "PROVENCE_ALPES_COTE_DAZUR",
+      "name": "Provence-Alpes-Côte d'Azur"
+    },
+    {
+      "region_id": "22",
+      "key": "RHONE_ALPES",
+      "name": "Rhône-Alpes"
+    },
+    {
+      "region_id": "26",
+      "key": "REUNION",
+      "name": "Réunion"
+    }
+  ]
+}

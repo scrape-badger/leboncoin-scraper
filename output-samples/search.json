@@ -1,0 +1,2967 @@
+{
+  "ads": [
+    {
+      "list_id": 3302205870,
+      "subject": "Vélo électrique BK20",
+      "body": "Je vends ce vélo électrique compact et moderne, parfait pour les déplacements urbains et les aventures en plein air.\n- Type de produit : Vélo électrique\n- Activité/Sport : Déplacements urbains, Plein air\n- Design : Cadre noir épuré, selle confortable\n- Fonctionnalités : Électrique, Pliable\n- Accessoires inclus : Repose-pieds, Éclairage avant et arrière\n- Matière : Acier et alliage léger\nÉtat neuf\nN'hésitez pas à me contacter pour plus d'informations ou de photos supplémentaires !",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/sport_plein_air/3302205870",
+      "status": "active",
+      "category_id": "29",
+      "category_name": "Sport & Plein air",
+      "price": [
+        650
+      ],
+      "price_cents": 65000,
+      "price_eur": 650.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-04 14:56:56",
+      "first_publication_at": "2026-11-04T14:56:56Z",
+      "index_date": "2026-12-01 20:40:48",
+      "index_at": "2026-12-01T20:40:48Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/c2/15/79c2159f7ebd2f5edf87da9ecf4274e700f69cbc.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/c2/15/79c2159f7ebd2f5edf87da9ecf4274e700f69cbc.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/c2/15/79c2159f7ebd2f5edf87da9ecf4274e700f69cbc.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6c/cb/0a/6ccb0ab5d1f36331efe110064e3cb02be349c480.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/cd/83/0fcd83e4490d89d5679671ad692f636b91ad8676.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/c2/15/79c2159f7ebd2f5edf87da9ecf4274e700f69cbc.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6c/cb/0a/6ccb0ab5d1f36331efe110064e3cb02be349c480.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/cd/83/0fcd83e4490d89d5679671ad692f636b91ad8676.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/c2/15/79c2159f7ebd2f5edf87da9ecf4274e700f69cbc.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6c/cb/0a/6ccb0ab5d1f36331efe110064e3cb02be349c480.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/cd/83/0fcd83e4490d89d5679671ad692f636b91ad8676.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/4692b00d-4931-5139-bef9-60df88d4c597?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/4692b00d-4931-5139-bef9-60df88d4c597?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/4692b00d-4931-5139-bef9-60df88d4c597?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "4010",
+          "value_label": "4010",
+          "values": [
+            "4010"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "M",
+          "value_label": "M",
+          "values": [
+            "M"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "etatneuf",
+          "value_label": "État neuf",
+          "values": [
+            "etatneuf"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "sports_hobbies_universe",
+          "key_label": "Univers",
+          "value": "adventure_outdoor",
+          "value_label": "Sports d’aventure et plein air",
+          "values": [
+            "adventure_outdoor"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "sports_hobbies_activity",
+          "key_label": "Activité",
+          "value": "other_adventure_outdoor",
+          "value_label": "Autre",
+          "values": [
+            "other_adventure_outdoor"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "sports_hobbies_product",
+          "key_label": "Produit",
+          "value": "equipment",
+          "value_label": "Matériel",
+          "values": [
+            "equipment"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "sports_hobbies_brand",
+          "key_label": "Marque",
+          "value": "no_brand",
+          "value_label": "Sans marque",
+          "values": [
+            "no_brand"
+          ],
+          "values_label": [],
+          "generic": true
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Francheville",
+        "city_label": "Francheville 69340",
+        "zipcode": "69340",
+        "district": null,
+        "lat": 45.738,
+        "lng": 4.771,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "d9d0b982-1ecc-4df6-b1ea-75eb4d1515cc",
+        "store_id": "16628111",
+        "type": "private",
+        "name": "Ben",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3301878403,
+      "subject": "Vélo électrique pliant Onesport",
+      "body": "Je vends ce vélo électrique pliant, pratique et compact pour vos déplacements urbains.\n120km d’autonomie, batterie 48 V 17 ah 250w 40 nm avec gâchette accélérateur si tu veux pas pédaler \nImbattable rapport qualité prix \nLumière avant arrière \nApplication Bluetooth \nAccessoires avec Cadena et support tel \n- Type de vélo : Vélo électrique\n- Univers : Mixte\n- Taille du cadre : M\n- Couleur : Noir\n- Taille des roues : 16 pouces\nÉtat neuf\nPrêt à rouler, il n'attend plus que vous !",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3301878403",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        549
+      ],
+      "price_cents": 54900,
+      "price_eur": 549.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-03 22:32:22",
+      "first_publication_at": "2026-11-03T22:32:22Z",
+      "index_date": "2026-11-19 13:48:05",
+      "index_at": "2026-11-19T13:48:05Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 6,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/56/66/1156669adb18d644679cd79aa467d7df5dff9078.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/56/66/1156669adb18d644679cd79aa467d7df5dff9078.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/56/66/1156669adb18d644679cd79aa467d7df5dff9078.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/e3/8e/e6e38eb3266a05500c1e9b4354f95733e010519c.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0d/51/10/0d51108835fd8c9379120d1f2ff63f9b34856638.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/34/ef/48/34ef4876453687ae63c2f007daa9c3b1ec957651.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9c/a9/9c/9ca99c1796cd12a604edc6e9433b6cf37b8160c6.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f6/2a/38/f62a38337859ce56f72463c8466c3075a17ce633.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/56/66/1156669adb18d644679cd79aa467d7df5dff9078.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/e3/8e/e6e38eb3266a05500c1e9b4354f95733e010519c.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0d/51/10/0d51108835fd8c9379120d1f2ff63f9b34856638.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/34/ef/48/34ef4876453687ae63c2f007daa9c3b1ec957651.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9c/a9/9c/9ca99c1796cd12a604edc6e9433b6cf37b8160c6.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f6/2a/38/f62a38337859ce56f72463c8466c3075a17ce633.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/56/66/1156669adb18d644679cd79aa467d7df5dff9078.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/e3/8e/e6e38eb3266a05500c1e9b4354f95733e010519c.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/0d/51/10/0d51108835fd8c9379120d1f2ff63f9b34856638.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/34/ef/48/34ef4876453687ae63c2f007daa9c3b1ec957651.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9c/a9/9c/9ca99c1796cd12a604edc6e9433b6cf37b8160c6.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f6/2a/38/f62a38337859ce56f72463c8466c3075a17ce633.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "0.97",
+          "value_label": "0.97",
+          "values": [
+            "0.97"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "52",
+          "value_label": "52",
+          "values": [
+            "52"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/78fed15d-8b0c-50d1-9dc5-48917acd69aa?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/78fed15d-8b0c-50d1-9dc5-48917acd69aa?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/78fed15d-8b0c-50d1-9dc5-48917acd69aa?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_size",
+          "key_label": "Taille",
+          "value": "M",
+          "value_label": "M",
+          "values": [
+            "M"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_brand",
+          "key_label": "Marque",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_color",
+          "key_label": "Couleur",
+          "value": "noir",
+          "value_label": "Noir",
+          "values": [
+            "noir"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "200",
+          "value_label": "20\" (ETRTO 406)",
+          "values": [
+            "200"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "etatneuf",
+          "value_label": "État neuf",
+          "values": [
+            "etatneuf"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "649",
+          "value_label": "649",
+          "values": [
+            "649"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Lyon",
+        "city_label": "Lyon 69006 Bellecombe",
+        "zipcode": "69006",
+        "district": "Bellecombe",
+        "lat": 45.763,
+        "lng": 4.868,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "f8772f78-8415-41b2-9df1-b0b8d715e2db",
+        "store_id": "57102285",
+        "type": "private",
+        "name": "Chedly",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3300081327,
+      "subject": "Vélo électrique 20\", pliable, peu roulé",
+      "body": "Je vends ce vélo électrique pliable, grande autonomie, peu roulé, confortable et pratique, idéal pour la ville comme pour les chemins.\n- Type de vélo : Fat-bike pliable\n- Univers : Mixte (cadre bas)\n- Marque : Wello\n- Taille des roues : 20x4.0 (ETRTO 406)\n- Couleur : Sable\n- Batterie : 720 Wh (grande autonomie)\n- Manette démarrage sans pédaler \n- Porte-bagages avant et arrière\nÉtat neuf, prêt à rouler, 580 km.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3300081327",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        1000
+      ],
+      "price_cents": 100000,
+      "price_eur": 1000.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-01 13:58:30",
+      "first_publication_at": "2026-11-01T13:58:30Z",
+      "index_date": "2026-12-01 10:50:40",
+      "index_at": "2026-12-01T10:50:40Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 14,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/c7/f7/7ac7f77e2eeba08f27a372de2f49da97dce9b8fe.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/c7/f7/7ac7f77e2eeba08f27a372de2f49da97dce9b8fe.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/c7/f7/7ac7f77e2eeba08f27a372de2f49da97dce9b8fe.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fc/6b/54/fc6b54557242fc0263e2b3e88fc05168e115d625.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/37/62/7c/37627c4db4818032eb6def75868372b2b210ad5a.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8c/55/19/8c55199ad33ed4d7a3f3efbbb1c81e6e7a957f20.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/14/35/59143540192a9f77e9ba551c9c0120d8d2f643e1.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e7/cb/88/e7cb88f9fa7d72ac875407aa41aaf74851b1370b.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/29/f3/7c29f388196de4453672e3e9a2728a937a8d888d.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/64/f2/66/64f266929ebb3437f0574e3a073fe176c652ab0d.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/ea/fb/d5eafbd2cc23e2195c71b64e4874230f1515b4b4.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a6/9e/83/a69e83c6100fcb3291b8bb8c0b3d2b5c1698c1d2.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/32/36/22/323622a51846f5d50d7b5e1813b5b757140b4517.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/e1/cc/26e1ccf65042ab3b58085edd74889fc46db5fefa.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/40/26/2a/40262adcc4acb986381b861363c18089c50942bf.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/29/74/dd/2974dde1cbc12aa46ee2595782e89b9e7b153489.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/c7/f7/7ac7f77e2eeba08f27a372de2f49da97dce9b8fe.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fc/6b/54/fc6b54557242fc0263e2b3e88fc05168e115d625.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/37/62/7c/37627c4db4818032eb6def75868372b2b210ad5a.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8c/55/19/8c55199ad33ed4d7a3f3efbbb1c81e6e7a957f20.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/14/35/59143540192a9f77e9ba551c9c0120d8d2f643e1.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e7/cb/88/e7cb88f9fa7d72ac875407aa41aaf74851b1370b.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/29/f3/7c29f388196de4453672e3e9a2728a937a8d888d.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/64/f2/66/64f266929ebb3437f0574e3a073fe176c652ab0d.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/ea/fb/d5eafbd2cc23e2195c71b64e4874230f1515b4b4.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a6/9e/83/a69e83c6100fcb3291b8bb8c0b3d2b5c1698c1d2.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/32/36/22/323622a51846f5d50d7b5e1813b5b757140b4517.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/e1/cc/26e1ccf65042ab3b58085edd74889fc46db5fefa.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/40/26/2a/40262adcc4acb986381b861363c18089c50942bf.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/29/74/dd/2974dde1cbc12aa46ee2595782e89b9e7b153489.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/c7/f7/7ac7f77e2eeba08f27a372de2f49da97dce9b8fe.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fc/6b/54/fc6b54557242fc0263e2b3e88fc05168e115d625.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/37/62/7c/37627c4db4818032eb6def75868372b2b210ad5a.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8c/55/19/8c55199ad33ed4d7a3f3efbbb1c81e6e7a957f20.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/14/35/59143540192a9f77e9ba551c9c0120d8d2f643e1.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e7/cb/88/e7cb88f9fa7d72ac875407aa41aaf74851b1370b.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/29/f3/7c29f388196de4453672e3e9a2728a937a8d888d.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/64/f2/66/64f266929ebb3437f0574e3a073fe176c652ab0d.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/ea/fb/d5eafbd2cc23e2195c71b64e4874230f1515b4b4.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a6/9e/83/a69e83c6100fcb3291b8bb8c0b3d2b5c1698c1d2.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/32/36/22/323622a51846f5d50d7b5e1813b5b757140b4517.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/e1/cc/26e1ccf65042ab3b58085edd74889fc46db5fefa.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/40/26/2a/40262adcc4acb986381b861363c18089c50942bf.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/29/74/dd/2974dde1cbc12aa46ee2595782e89b9e7b153489.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/f7200371-bed2-50fa-8fc8-d730514599bf?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/f7200371-bed2-50fa-8fc8-d730514599bf?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/f7200371-bed2-50fa-8fc8-d730514599bf?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "2783",
+          "value_label": "2783",
+          "values": [
+            "2783"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "M",
+          "value_label": "M",
+          "values": [
+            "M"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "fatbike",
+          "value_label": "fatbike",
+          "values": [
+            "fatbike"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "fatbike",
+          "value_label": "Fatbike",
+          "values": [
+            "fatbike"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_size",
+          "key_label": "Taille",
+          "value": "M",
+          "value_label": "M",
+          "values": [
+            "M"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_color",
+          "key_label": "Couleur",
+          "value": "beige",
+          "value_label": "Beige",
+          "values": [
+            "beige"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "200",
+          "value_label": "20\" (ETRTO 406)",
+          "values": [
+            "200"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycode",
+          "key_label": "Numéro d'identification du vélo",
+          "value": "AV37FDC8F8",
+          "value_label": "AV37FDC8F8",
+          "values": [
+            "AV37FDC8F8"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "etatneuf",
+          "value_label": "État neuf",
+          "values": [
+            "etatneuf"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "1400",
+          "value_label": "1400",
+          "values": [
+            "1400"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Champagne-au-Mont-d'Or",
+        "city_label": "Champagne-au-Mont-d'Or 69410",
+        "zipcode": "69410",
+        "district": null,
+        "lat": 45.793,
+        "lng": 4.791,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "d7958f1f-fdcf-42f8-8ec6-11d95f2d28fa",
+        "store_id": "33538535",
+        "type": "private",
+        "name": "Jo_el",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": true,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": true,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3238423949,
+      "subject": "Vélo électrique (Pamela Bikes by Rogue)",
+      "body": "Bonjour, \n\nJe vends mon vélo électrique Pamela Bikes C18 édition spéciale car je l'utilise finalement peu. \n\nAcheté neuf 2000€ en août 2025, il m'a transporté entre mon logement et la gare de Villefranche 5 ou 6 fois. \n\nIl est vendu avec tous les accessoires nécessaires à son utilisation (chargeur, panier)\n\nPour plus de renseignements vous pouvez aller voir directement le site Rogue > catégorie Pamela Bikes C18 (c'est la première version des Pamela Bikes)\n\nVous pouvez me contacter via le bon coin pour plus de renseignements ou de photos.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3238423949",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        1000
+      ],
+      "price_cents": 100000,
+      "price_eur": 1000.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-07-24 13:31:44",
+      "first_publication_at": "2026-07-24T13:31:44Z",
+      "index_date": "2026-11-25 09:19:21",
+      "index_at": "2026-11-25T09:19:21Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 2,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f8/ce/8c/f8ce8c37592d147e131d704b1d4b3dd411b3da5d.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f8/ce/8c/f8ce8c37592d147e131d704b1d4b3dd411b3da5d.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f8/ce/8c/f8ce8c37592d147e131d704b1d4b3dd411b3da5d.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/48/10/7c4810dd4a0d74b44fcb053a4921517df1c16e9f.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f8/ce/8c/f8ce8c37592d147e131d704b1d4b3dd411b3da5d.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/48/10/7c4810dd4a0d74b44fcb053a4921517df1c16e9f.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f8/ce/8c/f8ce8c37592d147e131d704b1d4b3dd411b3da5d.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/48/10/7c4810dd4a0d74b44fcb053a4921517df1c16e9f.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/7d9c4598-1201-5874-8485-332643273180?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/7d9c4598-1201-5874-8485-332643273180?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/7d9c4598-1201-5874-8485-332643273180?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "tresbonetat",
+          "value_label": "Très bon état",
+          "values": [
+            "tresbonetat"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "1500",
+          "value_label": "1500",
+          "values": [
+            "1500"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Gleizé",
+        "city_label": "Gleizé 69400",
+        "zipcode": "69400",
+        "district": null,
+        "lat": 45.979,
+        "lng": 4.693,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "e2e3ad8b-3555-41c9-bdb0-5c6042932021",
+        "store_id": "22923540",
+        "type": "private",
+        "name": "peyo222",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3273961831,
+      "subject": "Vélo électrique ENGWE Engine x",
+      "body": "Je vends ce vélo électrique ENGWE Engine X, idéal pour les déplacements urbains.\n- Type de vélo : Vélo électrique\n- Marque : ENGWE\n- Modèle : Engine X\n- Univers : Mixte\n- Taille du cadre : toute taille \n- Couleur : Orange\n-frein hydraulique ( option) alarme+ panier Thule \nPrêt à rouler, aucun frais à prévoir.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3273961831",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        900
+      ],
+      "price_cents": 90000,
+      "price_eur": 900.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-09-21 13:39:05",
+      "first_publication_at": "2026-09-21T13:39:05Z",
+      "index_date": "2026-10-24 22:35:24",
+      "index_at": "2026-10-24T22:35:24Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 4,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/e1/37/b1/e137b14c1223d7e1ed89447a6d229374ebe6a923.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/e1/37/b1/e137b14c1223d7e1ed89447a6d229374ebe6a923.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e1/37/b1/e137b14c1223d7e1ed89447a6d229374ebe6a923.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f4/98/d6/f498d6aa68e2627d82188695f3e196175d7deb45.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6f/91/03/6f9103c25c66e782b1334af0797e6f5cfe602f70.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7e/77/90/7e7790642867db5bd63f40a20fd358a127448b72.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e1/37/b1/e137b14c1223d7e1ed89447a6d229374ebe6a923.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f4/98/d6/f498d6aa68e2627d82188695f3e196175d7deb45.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6f/91/03/6f9103c25c66e782b1334af0797e6f5cfe602f70.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7e/77/90/7e7790642867db5bd63f40a20fd358a127448b72.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e1/37/b1/e137b14c1223d7e1ed89447a6d229374ebe6a923.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f4/98/d6/f498d6aa68e2627d82188695f3e196175d7deb45.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6f/91/03/6f9103c25c66e782b1334af0797e6f5cfe602f70.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7e/77/90/7e7790642867db5bd63f40a20fd358a127448b72.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "0.97",
+          "value_label": "0.97",
+          "values": [
+            "0.97"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "9",
+          "value_label": "9",
+          "values": [
+            "9"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/039f981d-d14e-529f-bd17-02088642468a?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/039f981d-d14e-529f-bd17-02088642468a?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/039f981d-d14e-529f-bd17-02088642468a?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_size",
+          "key_label": "Taille",
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_brand",
+          "key_label": "Marque",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_color",
+          "key_label": "Couleur",
+          "value": "orange",
+          "value_label": "Orange",
+          "values": [
+            "orange"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "200",
+          "value_label": "20\" (ETRTO 406)",
+          "values": [
+            "200"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "bonetat",
+          "value_label": "Bon état",
+          "values": [
+            "bonetat"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "950",
+          "value_label": "950",
+          "values": [
+            "950"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Saint-Didier-au-Mont-d'Or",
+        "city_label": "Saint-Didier-au-Mont-d'Or 69370",
+        "zipcode": "69370",
+        "district": null,
+        "lat": 45.811,
+        "lng": 4.798,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "e53cf90e-73e6-45cc-b1bb-e1841aa81293",
+        "store_id": "16336897",
+        "type": "private",
+        "name": "philippe",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3270642394,
+      "subject": "1 vélo électrique pliant",
+      "body": "Vélo électrique pliant \n- VG by Voltagreen British Edition de mai 2019 \n-  2795km\n-  Moteur pédalier BAFANG M400 couple 80 Nm\n- Batterie Panasonic 14Ah 505Wh soit + de 105km d’autonomie \n- Ecran LCD multifonctions avec 5 niveaux d’assistance\n- Eclairage automatique\n- Taille de roue 20’\n- Dérailleur NEXUS 7 cassette 7 vitesses intégrées\n- Freins à disque AV et Nexus Rollerbrake AR\n- Selle d’origine Royal Italy Freeway avec tige suspendue \n- Poids 20kg \n-  Housses de transport OVELO",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3270642394",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        850
+      ],
+      "price_cents": 85000,
+      "price_eur": 850.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-09-16 11:02:26",
+      "first_publication_at": "2026-09-16T11:02:26Z",
+      "index_date": "2026-11-04 12:29:47",
+      "index_at": "2026-11-04T12:29:47Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 8,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/16/4b/bf164bae33b9123e6fe0564c6a5522f88266de09.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/16/4b/bf164bae33b9123e6fe0564c6a5522f88266de09.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/16/4b/bf164bae33b9123e6fe0564c6a5522f88266de09.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/be/70/57be70f968d7aa27a5d8bd2dd0a812c5242950e4.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/08/fa/61/08fa6104555e1654fb3e7a043cac9a428f7ff416.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6d/19/ae/6d19ae15a0130c7d6c621c7f4dc2535e05ffa45c.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/74/91/ee74919855c9c6969cc7b1eb5fd585cb57eca6bb.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/92/75/a592754925318a7c32f386602fe64aebf0e8d9d2.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/fe/03/d5fe03a53fc2fe3dcd6593f7de3aceaf353bbe29.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/89/81/fe89815216187504d0aeade9004da6bd13c2bd63.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/16/4b/bf164bae33b9123e6fe0564c6a5522f88266de09.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/be/70/57be70f968d7aa27a5d8bd2dd0a812c5242950e4.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/08/fa/61/08fa6104555e1654fb3e7a043cac9a428f7ff416.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6d/19/ae/6d19ae15a0130c7d6c621c7f4dc2535e05ffa45c.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/74/91/ee74919855c9c6969cc7b1eb5fd585cb57eca6bb.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/92/75/a592754925318a7c32f386602fe64aebf0e8d9d2.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/fe/03/d5fe03a53fc2fe3dcd6593f7de3aceaf353bbe29.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/89/81/fe89815216187504d0aeade9004da6bd13c2bd63.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/16/4b/bf164bae33b9123e6fe0564c6a5522f88266de09.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/be/70/57be70f968d7aa27a5d8bd2dd0a812c5242950e4.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/08/fa/61/08fa6104555e1654fb3e7a043cac9a428f7ff416.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6d/19/ae/6d19ae15a0130c7d6c621c7f4dc2535e05ffa45c.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/74/91/ee74919855c9c6969cc7b1eb5fd585cb57eca6bb.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/92/75/a592754925318a7c32f386602fe64aebf0e8d9d2.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/fe/03/d5fe03a53fc2fe3dcd6593f7de3aceaf353bbe29.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/89/81/fe89815216187504d0aeade9004da6bd13c2bd63.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/385b37c9-75d6-5bae-b9a2-6630d260f208?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/385b37c9-75d6-5bae-b9a2-6630d260f208?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/385b37c9-75d6-5bae-b9a2-6630d260f208?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_size",
+          "key_label": "Taille",
+          "value": "M",
+          "value_label": "M",
+          "values": [
+            "M"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_brand",
+          "key_label": "Marque",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_color",
+          "key_label": "Couleur",
+          "value": "vert",
+          "value_label": "Vert",
+          "values": [
+            "vert"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "200",
+          "value_label": "20\" (ETRTO 406)",
+          "values": [
+            "200"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "bonetat",
+          "value_label": "Bon état",
+          "values": [
+            "bonetat"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Rillieux-la-Pape",
+        "city_label": "Rillieux-la-Pape 69140",
+        "zipcode": "69140",
+        "district": null,
+        "lat": 45.809,
+        "lng": 4.904,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "ba157270-ab37-4014-a0ea-2dba39b30684",
+        "store_id": "66966839",
+        "type": "private",
+        "name": "Christian",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3300601127,
+      "subject": "Vélo électrique EVELO Luna – modèle américain rare en France – moteur pédalier 250W",
+      "body": "Je vends mon vélo électrique EVELO Luna, une marque américaine. Il date d'environ.\n\nMotorisation\n\n• Moteur central au pédalier Tonaro 250W. Le poids est bien réparti et il monte bien les côtes.\n• Batterie lithium-ion 36V 10Ah sur le porte-bagages, amovible pour la recharge.\n• Assistance au pédalage réglable sur plusieurs niveaux, avec une commande au guidon.\n\nÉquipement\n\n• Cadre bas en aluminium, très facile à enjamber.\n• Fourche suspendue SR Suntour XCT.\n• Frein à disque à l'avant, freins Tektro.\n• Vitesses intégrées au moyeu, avec une poignée tournante.\n• Selle gel confortable.\n• Panier avant, rétroviseur, sonnette et éclairage avant.\n• Garde-boue avant et arrière, porte-bagages et feu arrière.\n\n✅ Le vélo est en bon état de fonctionnement et il est vendu avec son chargeur. Il porte quelques traces d'usage normales sur le cadre (voir photos).\n\n📍 Remise en main propre uniquement, essai possible sur place.\n💬 Je ne réponds pas aux échanges ni aux propositions farfelues.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3300601127",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        410
+      ],
+      "price_cents": 41000,
+      "price_eur": 410.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-01 21:24:54",
+      "first_publication_at": "2026-11-01T21:24:54Z",
+      "index_date": "2026-11-16 21:53:10",
+      "index_at": "2026-11-16T21:53:10Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 7,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/46/ba/a1/46baa1eec7f75eb510d845da8af592614c64d131.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/46/ba/a1/46baa1eec7f75eb510d845da8af592614c64d131.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/46/ba/a1/46baa1eec7f75eb510d845da8af592614c64d131.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/02/ee/6f/02ee6f210b1ccd54178ec1ec05591bdc6b10465d.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a2/e9/2d/a2e92d7a1b71680b81e77db881a7712faea38f09.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/a3/57/dda35737dddbe8d5f37924b33321002aeee0dce8.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/a1/71/86a1713181b6fe8ba88c8abeaa94b72b66b8606c.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/8b/56/708b565adf605775537e37c3e8f38ad78534b062.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/4c/d8/aa4cd88b98b2336f163044c7995b8481da4b468e.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/46/ba/a1/46baa1eec7f75eb510d845da8af592614c64d131.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/02/ee/6f/02ee6f210b1ccd54178ec1ec05591bdc6b10465d.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a2/e9/2d/a2e92d7a1b71680b81e77db881a7712faea38f09.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/a3/57/dda35737dddbe8d5f37924b33321002aeee0dce8.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/a1/71/86a1713181b6fe8ba88c8abeaa94b72b66b8606c.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/8b/56/708b565adf605775537e37c3e8f38ad78534b062.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/4c/d8/aa4cd88b98b2336f163044c7995b8481da4b468e.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/46/ba/a1/46baa1eec7f75eb510d845da8af592614c64d131.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/02/ee/6f/02ee6f210b1ccd54178ec1ec05591bdc6b10465d.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a2/e9/2d/a2e92d7a1b71680b81e77db881a7712faea38f09.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/a3/57/dda35737dddbe8d5f37924b33321002aeee0dce8.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/a1/71/86a1713181b6fe8ba88c8abeaa94b72b66b8606c.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/8b/56/708b565adf605775537e37c3e8f38ad78534b062.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/4c/d8/aa4cd88b98b2336f163044c7995b8481da4b468e.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/6a8ca9ba-fd86-5123-b32b-2ec98c2a968c?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/6a8ca9ba-fd86-5123-b32b-2ec98c2a968c?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/6a8ca9ba-fd86-5123-b32b-2ec98c2a968c?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "tresbonetat",
+          "value_label": "Très bon état",
+          "values": [
+            "tresbonetat"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "500",
+          "value_label": "500",
+          "values": [
+            "500"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Lyon",
+        "city_label": "Lyon 69007",
+        "zipcode": "69007",
+        "district": null,
+        "lat": 45.735,
+        "lng": 4.832,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "f97db8a4-878c-4bae-a8a4-7692845b7737",
+        "store_id": "43223758",
+        "type": "private",
+        "name": "Adelcla",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3274644224,
+      "subject": "⚡ gt73 pro – vélo électrique tout-terrain – neuf jamais utilisé",
+      "body": "Je vends ce GT73 Pro, vélo électrique tout-terrain au look type moto/dirt bike.\n\nFacture d'achat Disponible acheté il y a deux mois. \n\n👉 Vélo totalement neuf, jamais utilisé ni roulé.\nIl a uniquement été sorti pour vérification et photos.\n\n🔥 Caractéristiques :\n\nModèle : GT73 Pro\n\nMoteur électrique : 3000 W\n\nDouble batterie\n\nBatteries lithium 60 V – 18 Ah\n\nBatteries amovibles\n\nFreins à disque hydrauliques\n\nSuspensions avant et arrière\n\nPneus tout-terrain\n\nÉclairage LED\n\nClignotants\n\nÉcran numérique\n\nAccélérateur au guidon\n\nPédales\n\nChargeur(s) fourni(s)\n\nDimensions : 190 × 73 × 117 cm (L × l × H)\nHauteur de selle : environ 77 cm.\n\n💯 État neuf : aucune usure liée à l'utilisation puisqu'il n'a jamais roulé.\n\nVélo particulièrement adapté aux chemins, terrains privés et sorties tout-terrain.\n\n📍 À venir récupérer sur place\nPossibilité de voir le vélo avant achat.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3274644224",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        1680
+      ],
+      "price_cents": 168000,
+      "price_eur": 1680.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-09-22 15:21:05",
+      "first_publication_at": "2026-09-22T15:21:05Z",
+      "index_date": "2026-12-01 13:05:17",
+      "index_at": "2026-12-01T13:05:17Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/46/eb/9446eb85d582a64cae98fe7b5eff03d3f7bc0872.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/46/eb/9446eb85d582a64cae98fe7b5eff03d3f7bc0872.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/46/eb/9446eb85d582a64cae98fe7b5eff03d3f7bc0872.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/3f/a6/aa3fa6f175f1b019768e81b84a1e635da5a4e675.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/8c/eb/b58cebb341461e6af98386de98984112b5486336.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/46/eb/9446eb85d582a64cae98fe7b5eff03d3f7bc0872.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/3f/a6/aa3fa6f175f1b019768e81b84a1e635da5a4e675.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/8c/eb/b58cebb341461e6af98386de98984112b5486336.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/46/eb/9446eb85d582a64cae98fe7b5eff03d3f7bc0872.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/3f/a6/aa3fa6f175f1b019768e81b84a1e635da5a4e675.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/8c/eb/b58cebb341461e6af98386de98984112b5486336.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/3ea9b748-7b31-5e69-9946-80e972928011?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/3ea9b748-7b31-5e69-9946-80e972928011?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/3ea9b748-7b31-5e69-9946-80e972928011?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "30000",
+          "value_label": "30000",
+          "values": [
+            "30000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_size",
+          "key_label": "Taille",
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "condition",
+          "key_label": "État",
+          "value": "etatneuf",
+          "value_label": "État neuf",
+          "values": [
+            "etatneuf"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "mondial_relay",
+          "value_label": "mondial_relay",
+          "values": [
+            "mondial_relay",
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Villeurbanne",
+        "city_label": "Villeurbanne 69100",
+        "zipcode": "69100",
+        "district": null,
+        "lat": 45.769,
+        "lng": 4.878,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "112331d9-a4e0-4432-875d-dfc026adaab0",
+        "store_id": "70058668",
+        "type": "private",
+        "name": "Yves",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": true,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": true,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3318256271,
+      "subject": "Vélo électrique",
+      "body": "Je vends ce vélo électrique B'Twin, idéal pour vos déplacements urbains.\n- Type de vélo : Vélo électrique\n- Univers : \n- Marque : B'Twin\nPrêt à rouler, aucun frais à prévoir.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3318256271",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        400
+      ],
+      "price_cents": 40000,
+      "price_eur": 400.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-26 16:44:39",
+      "first_publication_at": "2026-11-26T16:44:39Z",
+      "index_date": "2026-11-26 16:44:39",
+      "index_at": "2026-11-26T16:44:39Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/0f/c3/5b0fc37b347bb64abc01fdf05564667d56b10640.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/0f/c3/5b0fc37b347bb64abc01fdf05564667d56b10640.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/0f/c3/5b0fc37b347bb64abc01fdf05564667d56b10640.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8f/d0/8d/8fd08d06745b83158e62301dbab4cd721f7a47a2.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/90/18/b5901855d22be2598efcf3b7061340272a6895df.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/0f/c3/5b0fc37b347bb64abc01fdf05564667d56b10640.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8f/d0/8d/8fd08d06745b83158e62301dbab4cd721f7a47a2.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/90/18/b5901855d22be2598efcf3b7061340272a6895df.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/0f/c3/5b0fc37b347bb64abc01fdf05564667d56b10640.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/8f/d0/8d/8fd08d06745b83158e62301dbab4cd721f7a47a2.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/90/18/b5901855d22be2598efcf3b7061340272a6895df.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "7",
+          "value_label": "7",
+          "values": [
+            "7"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/5a11bc90-d7c1-52a7-b3e2-58472d2e9ac3?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/5a11bc90-d7c1-52a7-b3e2-58472d2e9ac3?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/5a11bc90-d7c1-52a7-b3e2-58472d2e9ac3?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "homme",
+          "value_label": "Homme",
+          "values": [
+            "homme"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Alix",
+        "city_label": "Alix 69380",
+        "zipcode": "69380",
+        "district": null,
+        "lat": 45.911,
+        "lng": 4.652,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "8a3f5b5f-8ccb-4a93-a39d-3e4dbb39badb",
+        "store_id": "16091488",
+        "type": "private",
+        "name": "Stef",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3296708089,
+      "subject": "Velo électrique",
+      "body": "Je vends ce vélo électrique fatbike, idéal pour les balades sur tous types de terrains.\n- Type de vélo : Vélo électrique\n- Univers : Mixte\n- Couleur : Noir\nPrêt à rouler",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/velos/3296708089",
+      "status": "active",
+      "category_id": "55",
+      "category_name": "Vélos",
+      "price": [
+        500
+      ],
+      "price_cents": 50000,
+      "price_eur": 500.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-10-27 22:40:20",
+      "first_publication_at": "2026-10-27T22:40:20Z",
+      "index_date": "2026-11-26 21:35:09",
+      "index_at": "2026-11-26T21:35:09Z",
+      "expiration_date": null,
+      "expiration_at": null,
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 6,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/10/f1/dc10f1295ccd7e4184109637eb5b227fe1644626.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/10/f1/dc10f1295ccd7e4184109637eb5b227fe1644626.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/10/f1/dc10f1295ccd7e4184109637eb5b227fe1644626.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/b2/8b/a4b28b7c1fb230284c6e5db7d1572115b6a5bc30.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6b/82/c8/6b82c872a2d65b62ec1408ac49105e6b7a607012.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/41/d2/df41d2bad5ba0ed3e872b891f6167017e966ffec.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/96/4f/ee/964fee86220d17f1c38b236ad6d3e1d18b2c276b.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/80/a9/5580a9339651055854a406d21cca895f5cc37a97.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/10/f1/dc10f1295ccd7e4184109637eb5b227fe1644626.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/b2/8b/a4b28b7c1fb230284c6e5db7d1572115b6a5bc30.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6b/82/c8/6b82c872a2d65b62ec1408ac49105e6b7a607012.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/41/d2/df41d2bad5ba0ed3e872b891f6167017e966ffec.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/96/4f/ee/964fee86220d17f1c38b236ad6d3e1d18b2c276b.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/80/a9/5580a9339651055854a406d21cca895f5cc37a97.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/10/f1/dc10f1295ccd7e4184109637eb5b227fe1644626.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/b2/8b/a4b28b7c1fb230284c6e5db7d1572115b6a5bc30.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/6b/82/c8/6b82c872a2d65b62ec1408ac49105e6b7a607012.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/41/d2/df41d2bad5ba0ed3e872b891f6167017e966ffec.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/96/4f/ee/964fee86220d17f1c38b236ad6d3e1d18b2c276b.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/80/a9/5580a9339651055854a406d21cca895f5cc37a97.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/1c9a0bd7-1d1b-52ee-97c8-2eeb8da390ff?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/1c9a0bd7-1d1b-52ee-97c8-2eeb8da390ff?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/1c9a0bd7-1d1b-52ee-97c8-2eeb8da390ff?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_weight",
+          "key_label": null,
+          "value": "40000",
+          "value_label": "40000",
+          "values": [
+            "40000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "estimated_parcel_size",
+          "key_label": null,
+          "value": "L",
+          "value_label": "L",
+          "values": [
+            "L"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_bundleable",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "purchase_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "negotiation_cta_visible",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "pricing_product",
+          "key_label": null,
+          "value": "electrique",
+          "value_label": "electrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "country_isocode3166",
+          "key_label": null,
+          "value": "FR",
+          "value_label": "FR",
+          "values": [
+            "FR"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "bicycle_type",
+          "key_label": "Type",
+          "value": "electrique",
+          "value_label": "Vélo électrique",
+          "values": [
+            "electrique"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "bicycle_wheel_size",
+          "key_label": "Taille de roue",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "accessories_univers",
+          "key_label": "Univers",
+          "value": "mixte",
+          "value_label": "Mixte",
+          "values": [
+            "mixte"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "shipping_type",
+          "key_label": null,
+          "value": "face_to_face",
+          "value_label": "face_to_face",
+          "values": [
+            "face_to_face"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "shippable",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "payment_methods",
+          "key_label": null,
+          "value": "installments3x",
+          "value_label": "installments3x",
+          "values": [
+            "installments3x",
+            "installments4x"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Lyon",
+        "city_label": "Lyon 69008",
+        "zipcode": "69008",
+        "district": null,
+        "lat": 45.744,
+        "lng": 4.871,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "96478b07-29d9-458e-a27f-5f1b4e05e7cc",
+        "store_id": "60807415",
+        "type": "private",
+        "name": "Max",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    }
+  ],
+  "total": 2646,
+  "total_all": 2646,
+  "total_pro": 811,
+  "total_private": 1835,
+  "total_shippable": 0,
+  "max_pages": 265,
+  "page": 1,
+  "limit": 10,
+  "source": "api"
+}

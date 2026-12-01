@@ -1,0 +1,12 @@
+{
+  "markets": [
+    {
+      "code": "fr",
+      "domain": "www.leboncoin.fr",
+      "country_code": "FR",
+      "locale": "fr-FR",
+      "currency": "EUR",
+      "name": "France"
+    }
+  ]
+}

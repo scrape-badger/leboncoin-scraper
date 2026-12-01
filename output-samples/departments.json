@@ -1,0 +1,504 @@
+{
+  "departments": [
+    {
+      "department_id": "67",
+      "region_id": "1",
+      "name": "Bas-Rhin"
+    },
+    {
+      "department_id": "68",
+      "region_id": "1",
+      "name": "Haut-Rhin"
+    },
+    {
+      "department_id": "24",
+      "region_id": "2",
+      "name": "Dordogne"
+    },
+    {
+      "department_id": "33",
+      "region_id": "2",
+      "name": "Gironde"
+    },
+    {
+      "department_id": "40",
+      "region_id": "2",
+      "name": "Landes"
+    },
+    {
+      "department_id": "47",
+      "region_id": "2",
+      "name": "Lot-et-Garonne"
+    },
+    {
+      "department_id": "64",
+      "region_id": "2",
+      "name": "Pyrénées-Atlantiques"
+    },
+    {
+      "department_id": "3",
+      "region_id": "3",
+      "name": "Allier"
+    },
+    {
+      "department_id": "15",
+      "region_id": "3",
+      "name": "Cantal"
+    },
+    {
+      "department_id": "43",
+      "region_id": "3",
+      "name": "Haute-Loire"
+    },
+    {
+      "department_id": "63",
+      "region_id": "3",
+      "name": "Puy-de-Dôme"
+    },
+    {
+      "department_id": "14",
+      "region_id": "4",
+      "name": "Calvados"
+    },
+    {
+      "department_id": "50",
+      "region_id": "4",
+      "name": "Manche"
+    },
+    {
+      "department_id": "61",
+      "region_id": "4",
+      "name": "Orne"
+    },
+    {
+      "department_id": "21",
+      "region_id": "5",
+      "name": "Côte-d'Or"
+    },
+    {
+      "department_id": "58",
+      "region_id": "5",
+      "name": "Nièvre"
+    },
+    {
+      "department_id": "71",
+      "region_id": "5",
+      "name": "Saône-et-Loire"
+    },
+    {
+      "department_id": "89",
+      "region_id": "5",
+      "name": "Yonne"
+    },
+    {
+      "department_id": "22",
+      "region_id": "6",
+      "name": "Côtes-d'Armor"
+    },
+    {
+      "department_id": "29",
+      "region_id": "6",
+      "name": "Finistère"
+    },
+    {
+      "department_id": "35",
+      "region_id": "6",
+      "name": "Ille-et-Vilaine"
+    },
+    {
+      "department_id": "56",
+      "region_id": "6",
+      "name": "Morbihan"
+    },
+    {
+      "department_id": "18",
+      "region_id": "7",
+      "name": "Cher"
+    },
+    {
+      "department_id": "28",
+      "region_id": "7",
+      "name": "Eure-et-Loir"
+    },
+    {
+      "department_id": "36",
+      "region_id": "7",
+      "name": "Indre"
+    },
+    {
+      "department_id": "37",
+      "region_id": "7",
+      "name": "Indre-et-Loire"
+    },
+    {
+      "department_id": "41",
+      "region_id": "7",
+      "name": "Loir-et-Cher"
+    },
+    {
+      "department_id": "45",
+      "region_id": "7",
+      "name": "Loiret"
+    },
+    {
+      "department_id": "8",
+      "region_id": "8",
+      "name": "Ardennes"
+    },
+    {
+      "department_id": "10",
+      "region_id": "8",
+      "name": "Aube"
+    },
+    {
+      "department_id": "51",
+      "region_id": "8",
+      "name": "Marne"
+    },
+    {
+      "department_id": "52",
+      "region_id": "8",
+      "name": "Haute-Marne"
+    },
+    {
+      "department_id": "25",
+      "region_id": "10",
+      "name": "Doubs"
+    },
+    {
+      "department_id": "39",
+      "region_id": "10",
+      "name": "Jura"
+    },
+    {
+      "department_id": "70",
+      "region_id": "10",
+      "name": "Haute-Saône"
+    },
+    {
+      "department_id": "90",
+      "region_id": "10",
+      "name": "Territoire de Belfort"
+    },
+    {
+      "department_id": "27",
+      "region_id": "11",
+      "name": "Eure"
+    },
+    {
+      "department_id": "76",
+      "region_id": "11",
+      "name": "Seine-Maritime"
+    },
+    {
+      "department_id": "75",
+      "region_id": "12",
+      "name": "Paris"
+    },
+    {
+      "department_id": "77",
+      "region_id": "12",
+      "name": "Seine-et-Marne"
+    },
+    {
+      "department_id": "78",
+      "region_id": "12",
+      "name": "Yvelines"
+    },
+    {
+      "department_id": "91",
+      "region_id": "12",
+      "name": "Essonne"
+    },
+    {
+      "department_id": "92",
+      "region_id": "12",
+      "name": "Hauts-de-Seine"
+    },
+    {
+      "department_id": "93",
+      "region_id": "12",
+      "name": "Seine-Saint-Denis"
+    },
+    {
+      "department_id": "94",
+      "region_id": "12",
+      "name": "Val-de-Marne"
+    },
+    {
+      "department_id": "95",
+      "region_id": "12",
+      "name": "Val-d'Oise"
+    },
+    {
+      "department_id": "11",
+      "region_id": "13",
+      "name": "Aude"
+    },
+    {
+      "department_id": "30",
+      "region_id": "13",
+      "name": "Gard"
+    },
+    {
+      "department_id": "34",
+      "region_id": "13",
+      "name": "Hérault"
+    },
+    {
+      "department_id": "48",
+      "region_id": "13",
+      "name": "Lozère"
+    },
+    {
+      "department_id": "66",
+      "region_id": "13",
+      "name": "Pyrénées-Orientales"
+    },
+    {
+      "department_id": "19",
+      "region_id": "14",
+      "name": "Corrèze"
+    },
+    {
+      "department_id": "23",
+      "region_id": "14",
+      "name": "Creuse"
+    },
+    {
+      "department_id": "87",
+      "region_id": "14",
+      "name": "Haute-Vienne"
+    },
+    {
+      "department_id": "54",
+      "region_id": "15",
+      "name": "Meurthe-et-Moselle"
+    },
+    {
+      "department_id": "55",
+      "region_id": "15",
+      "name": "Meuse"
+    },
+    {
+      "department_id": "57",
+      "region_id": "15",
+      "name": "Moselle"
+    },
+    {
+      "department_id": "88",
+      "region_id": "15",
+      "name": "Vosges"
+    },
+    {
+      "department_id": "9",
+      "region_id": "16",
+      "name": "Ariège"
+    },
+    {
+      "department_id": "12",
+      "region_id": "16",
+      "name": "Aveyron"
+    },
+    {
+      "department_id": "31",
+      "region_id": "16",
+      "name": "Haute-Garonne"
+    },
+    {
+      "department_id": "32",
+      "region_id": "16",
+      "name": "Gers"
+    },
+    {
+      "department_id": "46",
+      "region_id": "16",
+      "name": "Lot"
+    },
+    {
+      "department_id": "65",
+      "region_id": "16",
+      "name": "Hautes-Pyrénées"
+    },
+    {
+      "department_id": "81",
+      "region_id": "16",
+      "name": "Tarn"
+    },
+    {
+      "department_id": "82",
+      "region_id": "16",
+      "name": "Tarn-et-Garonne"
+    },
+    {
+      "department_id": "59",
+      "region_id": "17",
+      "name": "Nord"
+    },
+    {
+      "department_id": "62",
+      "region_id": "17",
+      "name": "Pas-de-Calais"
+    },
+    {
+      "department_id": "44",
+      "region_id": "18",
+      "name": "Loire-Atlantique"
+    },
+    {
+      "department_id": "49",
+      "region_id": "18",
+      "name": "Maine-et-Loire"
+    },
+    {
+      "department_id": "53",
+      "region_id": "18",
+      "name": "Mayenne"
+    },
+    {
+      "department_id": "72",
+      "region_id": "18",
+      "name": "Sarthe"
+    },
+    {
+      "department_id": "85",
+      "region_id": "18",
+      "name": "Vendée"
+    },
+    {
+      "department_id": "2",
+      "region_id": "19",
+      "name": "Aisne"
+    },
+    {
+      "department_id": "60",
+      "region_id": "19",
+      "name": "Oise"
+    },
+    {
+      "department_id": "80",
+      "region_id": "19",
+      "name": "Somme"
+    },
+    {
+      "department_id": "16",
+      "region_id": "20",
+      "name": "Charente"
+    },
+    {
+      "department_id": "17",
+      "region_id": "20",
+      "name": "Charente-Maritime"
+    },
+    {
+      "department_id": "79",
+      "region_id": "20",
+      "name": "Deux-Sèvres"
+    },
+    {
+      "department_id": "86",
+      "region_id": "20",
+      "name": "Vienne"
+    },
+    {
+      "department_id": "4",
+      "region_id": "21",
+      "name": "Alpes-de-Haute-Provence"
+    },
+    {
+      "department_id": "5",
+      "region_id": "21",
+      "name": "Hautes-Alpes"
+    },
+    {
+      "department_id": "6",
+      "region_id": "21",
+      "name": "Alpes-Maritimes"
+    },
+    {
+      "department_id": "13",
+      "region_id": "21",
+      "name": "Bouches-du-Rhône"
+    },
+    {
+      "department_id": "83",
+      "region_id": "21",
+      "name": "Var"
+    },
+    {
+      "department_id": "84",
+      "region_id": "21",
+      "name": "Vaucluse"
+    },
+    {
+      "department_id": "1",
+      "region_id": "22",
+      "name": "Ain"
+    },
+    {
+      "department_id": "7",
+      "region_id": "22",
+      "name": "Ardèche"
+    },
+    {
+      "department_id": "26",
+      "region_id": "22",
+      "name": "Drôme"
+    },
+    {
+      "department_id": "38",
+      "region_id": "22",
+      "name": "Isère"
+    },
+    {
+      "department_id": "42",
+      "region_id": "22",
+      "name": "Loire"
+    },
+    {
+      "department_id": "69",
+      "region_id": "22",
+      "name": "Rhône"
+    },
+    {
+      "department_id": "73",
+      "region_id": "22",
+      "name": "Savoie"
+    },
+    {
+      "department_id": "74",
+      "region_id": "22",
+      "name": "Haute-Savoie"
+    },
+    {
+      "department_id": "2A",
+      "region_id": "9",
+      "name": "Corse-du-Sud"
+    },
+    {
+      "department_id": "2B",
+      "region_id": "9",
+      "name": "Haute-Corse"
+    },
+    {
+      "department_id": "971",
+      "region_id": "23",
+      "name": "Guadeloupe"
+    },
+    {
+      "department_id": "972",
+      "region_id": "24",
+      "name": "Martinique"
+    },
+    {
+      "department_id": "973",
+      "region_id": "25",
+      "name": "Guyane"
+    },
+    {
+      "department_id": "974",
+      "region_id": "26",
+      "name": "Réunion"
+    }
+  ]
+}

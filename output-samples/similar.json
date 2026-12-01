@@ -1,0 +1,5055 @@
+{
+  "list_id": 3306286994,
+  "ads": [
+    {
+      "list_id": 3321707096,
+      "subject": "Renault kangoo décembre 2020",
+      "body": "Je vends mon Renault Kangoo de décembre 2020. Véhicule utilitaire pratique et spacieux, idéal pour les professionnels, artisans ou particuliers ayant besoin d’un espace de chargement.\n\nCaractéristiques :\n\n* Année : décembre 2020\n* Kilométrage : 165 913 km\n* Motorisation : Diesel 95 ch\n* Puissance fiscale : 5 CV\n* Boîte de vitesses manuelle\n* Couleur : blanc\n* Nombre de places : 2\n* Nombre de portes : 3\n* Crit’Air 2\n* Norme antipollution : Euro 6\n* Contrôle technique valide\n\nÉquipements et options :\n\n* Climatisation\n* Autoradio Bluetooth\n* Vitres électriques\n* Fermeture centralisée\n* Direction assistée\n* Régulateur et limiteur de vitesse\n* Grand espace de chargement\n\nVéhicule disponible et visible à Besançon (25000).\n\nPossibilité de venir voir et essayer le véhicule sur rendez-vous.\n\nPour toute information complémentaire ou demande de photos, n’hésitez pas à me contacter par message ou appeler.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321707096",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        7200
+      ],
+      "price_cents": 720000,
+      "price_eur": 7200.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:56:53",
+      "first_publication_at": "2026-12-01T21:56:53Z",
+      "index_date": "2026-12-01 21:56:53",
+      "index_at": "2026-12-01T21:56:53Z",
+      "expiration_date": "2027-01-30 21:56:53",
+      "expiration_at": "2027-01-30T21:56:53Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/e0/74/f2e074bd25019faad61244eef9c45fd3d445498e.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/e0/74/f2e074bd25019faad61244eef9c45fd3d445498e.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/e0/74/f2e074bd25019faad61244eef9c45fd3d445498e.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/37/ce/ef37ce521487a6a7660b64cd0c0a7b192ee7e01f.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/53/29/dc5329fecab59fbeeaa9b9264485c792d2971769.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/e0/74/f2e074bd25019faad61244eef9c45fd3d445498e.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/37/ce/ef37ce521487a6a7660b64cd0c0a7b192ee7e01f.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/53/29/dc5329fecab59fbeeaa9b9264485c792d2971769.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/e0/74/f2e074bd25019faad61244eef9c45fd3d445498e.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/37/ce/ef37ce521487a6a7660b64cd0c0a7b192ee7e01f.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/53/29/dc5329fecab59fbeeaa9b9264485c792d2971769.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "34",
+          "value_label": "34",
+          "values": [
+            "34"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/817b7a1a-dd97-5996-a323-dd76b42f7dc1?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/817b7a1a-dd97-5996-a323-dd76b42f7dc1?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/817b7a1a-dd97-5996-a323-dd76b42f7dc1?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Renault",
+          "value_label": "Renault",
+          "values": [
+            "Renault"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Kangoo",
+          "value_label": "Kangoo",
+          "values": [
+            "Kangoo",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "RENAULT",
+          "value_label": "RENAULT",
+          "values": [
+            "RENAULT"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "RENAULT_Kangoo",
+          "value_label": "Kangoo",
+          "values": [
+            "RENAULT_Kangoo",
+            "RENAULT_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2020",
+          "value_label": "2020",
+          "values": [
+            "2020"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "165913",
+          "value_label": "165913 km",
+          "values": [
+            "165913"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "2",
+          "value_label": "Diesel",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "3",
+          "value_label": "3",
+          "values": [
+            "3"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "true",
+          "value_label": "Oui",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "12/2020",
+          "value_label": "12/2020",
+          "values": [
+            "12/2020"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "voituresociete",
+          "value_label": "Voiture société, commerciale",
+          "values": [
+            "voituresociete"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "blanc",
+          "value_label": "Blanc",
+          "values": [
+            "blanc"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "5",
+          "value_label": "5 Cv",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "95",
+          "value_label": "95 Ch",
+          "values": [
+            "95"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "optimumv2",
+          "value_label": "optimumv2",
+          "values": [
+            "optimumv2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "6560",
+          "value_label": "6560",
+          "values": [
+            "6560"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "7260",
+          "value_label": "7260",
+          "values": [
+            "7260"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_3_5",
+          "value_label": "Prix équitable",
+          "values": [
+            "badge_key_3_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "10",
+        "region_name": "Franche-Comté",
+        "department_id": "25",
+        "department_name": "Doubs",
+        "city": "Besançon",
+        "city_label": "Besançon 25000",
+        "zipcode": "25000",
+        "district": null,
+        "lat": 47.24276,
+        "lng": 6.0254,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "39a17a57-643e-4553-9e07-66acd6af936c",
+        "store_id": "45974726",
+        "type": "private",
+        "name": "Pinkaperla",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321706631,
+      "subject": "Renault Koleos 2",
+      "body": "Renault Koleos 2 2017 DCI 1.6 130 CV Gris foncé \nTres bon état général entretien ok pneus av ok, pneus arr seront changés pour la vente\nTravaux sur train av(bras suspension neuf) disque et plaquettes av remplacés en juillet \nVehicule achète en 2023 à 78500km\nContrôle technique sera fait pour la vente\nFactures disponibles\nVehicule très confortable et très sécurité \nÉconomique 1050 km autonomie avec 125€\n Intérieur très propre \nAucun frais à prévoir \nCarrosserie ok juste un accroc sur angle pare-chocs arr\nPrix à débattre dans la limite du raisonnable",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321706631",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        10000
+      ],
+      "price_cents": 1000000,
+      "price_eur": 10000.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:56:36",
+      "first_publication_at": "2026-12-01T21:56:36Z",
+      "index_date": "2026-12-01 21:56:36",
+      "index_at": "2026-12-01T21:56:36Z",
+      "expiration_date": "2027-01-30 21:56:36",
+      "expiration_at": "2027-01-30T21:56:36Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 5,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/c4/aa/70c4aab083c48d9bd4ce4ae34e703735e8ea56ae.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/c4/aa/70c4aab083c48d9bd4ce4ae34e703735e8ea56ae.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/c4/aa/70c4aab083c48d9bd4ce4ae34e703735e8ea56ae.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5d/5c/21/5d5c217b6384e0bdfb446242b58f9a18f063b561.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c9/9f/f4/c99ff408876c47bf1085215b910a51c9636a5b4e.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/fe/e8/a4fee81fb4cf1d642e866d027d2a6e025c6fb512.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/df/ed/45dfed4708ba2a68a790d7e2b55446549fa0cc8c.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/c4/aa/70c4aab083c48d9bd4ce4ae34e703735e8ea56ae.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5d/5c/21/5d5c217b6384e0bdfb446242b58f9a18f063b561.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c9/9f/f4/c99ff408876c47bf1085215b910a51c9636a5b4e.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/fe/e8/a4fee81fb4cf1d642e866d027d2a6e025c6fb512.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/df/ed/45dfed4708ba2a68a790d7e2b55446549fa0cc8c.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/c4/aa/70c4aab083c48d9bd4ce4ae34e703735e8ea56ae.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5d/5c/21/5d5c217b6384e0bdfb446242b58f9a18f063b561.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c9/9f/f4/c99ff408876c47bf1085215b910a51c9636a5b4e.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/fe/e8/a4fee81fb4cf1d642e866d027d2a6e025c6fb512.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/df/ed/45dfed4708ba2a68a790d7e2b55446549fa0cc8c.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/ef58e856-4a24-51f6-a43b-7444e33c11f4?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/ef58e856-4a24-51f6-a43b-7444e33c11f4?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/ef58e856-4a24-51f6-a43b-7444e33c11f4?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Renault",
+          "value_label": "Renault",
+          "values": [
+            "Renault"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Koleos",
+          "value_label": "Koleos",
+          "values": [
+            "Koleos",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "RENAULT",
+          "value_label": "RENAULT",
+          "values": [
+            "RENAULT"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "RENAULT_Koleos",
+          "value_label": "Koleos",
+          "values": [
+            "RENAULT_Koleos",
+            "RENAULT_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2017",
+          "value_label": "2017",
+          "values": [
+            "2017"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "145950",
+          "value_label": "145950 km",
+          "values": [
+            "145950"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "2",
+          "value_label": "Diesel",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "RENAULT_Koleos_Zen",
+          "value_label": "Zen",
+          "values": [
+            "RENAULT_Koleos_Zen",
+            "RENAULT_model_all_finition_all",
+            "RENAULT_Koleos_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "Koleos 1.6 dCi 130ch energy Zen",
+          "value_label": "Koleos 1.6 dCi 130ch energy Zen",
+          "values": [
+            "Koleos 1.6 dCi 130ch energy Zen"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "11/2017",
+          "value_label": "11/2017",
+          "values": [
+            "11/2017"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "4x4",
+          "value_label": "4x4, SUV, Crossover & Pick-up",
+          "values": [
+            "4x4"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Cuir partiel, Tissu",
+          "values": [
+            "partial_leather",
+            "fabric"
+          ],
+          "values_label": [
+            "Cuir partiel",
+            "Tissu"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Véhicule non fumeur, Réparations utiles déjà faites, Factures disponibles, Carnet d'entretien disponible",
+          "values": [
+            "nonsmoking_vehicle",
+            "useful_repairs_done",
+            "available_invoices",
+            "maintenance_booklet_available"
+          ],
+          "values_label": [
+            "Véhicule non fumeur",
+            "Réparations utiles déjà faites",
+            "Factures disponibles",
+            "Carnet d'entretien disponible"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Aide au stationnement, Alerte de franchissement involontaire de ligne (AFIL), Allumage automatique des phares, Apple CarPlay / Android Auto, Bluetooth, Caméra de recul, Chargeurs USB, Climatisation, Essuie-glaces automatiques, Jantes en alliage, Ordinateur de bord, Phares anti-brouillard, Phares LED / Xenon, Reconnaissance des panneaux de signalisation, Roue de secours, Régulateur de vitesse, Siège arrière rabattable, Siège réglable en hauteur, Système audio haut de gamme, Système d'accès sans clé, Système de navigation, Système de surveillance pression pneus (TPMS), Vitres électriques arrières, Volant réglable en hauteur",
+          "values": [
+            "parking_assistance",
+            "lane_departure_warning",
+            "automatic_headlights",
+            "apple_carplay_android_auto",
+            "bluetooth",
+            "rearview_camera",
+            "usb_chargers",
+            "air_conditioning",
+            "automatic_windscreen_wipers",
+            "alloy_wheels",
+            "on_board_computer",
+            "fog_lights",
+            "led_xenon_headlights",
+            "traffic_sign_recognition",
+            "spare_wheel",
+            "cruise_control",
+            "rear_folding_seats",
+            "height_adjustable_seat",
+            "premium_sound_system",
+            "keyless_access_system",
+            "navigation_system",
+            "tyre_pressure_monitoring_system",
+            "electric_rear_windows",
+            "height_adjustable_steering_wheel"
+          ],
+          "values_label": [
+            "Aide au stationnement",
+            "Alerte de franchissement involontaire de ligne (AFIL)",
+            "Allumage automatique des phares",
+            "Apple CarPlay / Android Auto",
+            "Bluetooth",
+            "Caméra de recul",
+            "Chargeurs USB",
+            "Climatisation",
+            "Essuie-glaces automatiques",
+            "Jantes en alliage",
+            "Ordinateur de bord",
+            "Phares anti-brouillard",
+            "Phares LED / Xenon",
+            "Reconnaissance des panneaux de signalisation",
+            "Roue de secours",
+            "Régulateur de vitesse",
+            "Siège arrière rabattable",
+            "Siège réglable en hauteur",
+            "Système audio haut de gamme",
+            "Système d'accès sans clé",
+            "Système de navigation",
+            "Système de surveillance pression pneus (TPMS)",
+            "Vitres électriques arrières",
+            "Volant réglable en hauteur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "critair",
+          "key_label": "Crit'Air",
+          "value": "6",
+          "value_label": "Non classé",
+          "values": [
+            "6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "7",
+          "value_label": "7 Cv",
+          "values": [
+            "7"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "130",
+          "value_label": "130 Ch",
+          "values": [
+            "130"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "optimumv2",
+          "value_label": "optimumv2",
+          "values": [
+            "optimumv2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "10460",
+          "value_label": "10460",
+          "values": [
+            "10460"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "11560",
+          "value_label": "11560",
+          "values": [
+            "11560"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_4_5",
+          "value_label": "Bonne affaire",
+          "values": [
+            "badge_key_4_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "1714971",
+          "value_label": "1714971",
+          "values": [
+            "1714971"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "2",
+        "region_name": "Aquitaine",
+        "department_id": "47",
+        "department_name": "Lot-et-Garonne",
+        "city": "Laplume",
+        "city_label": "Laplume 47310",
+        "zipcode": "47310",
+        "district": null,
+        "lat": 44.11325,
+        "lng": 0.52987,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "8427392b-5658-49f8-8990-79a292a116d4",
+        "store_id": "26641439",
+        "type": "private",
+        "name": "Edwige",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": true,
+        "booster": false,
+        "photosup": true,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3065166388,
+      "subject": "Bmw x1 sdrive 18d confort 143ch 2011",
+      "body": "***Notre garage est agrée par la\npréfecture pour changement de votre carte\ngrise plus plaques d'immatriculation.***\n\nastuce : pour retrouvez tous les offres de dm\nautos\ntapez : \" DM AUTOS \" sur la barre de\nrecherche du site leboncoin\n\nBMW X1SDRIVE 18D CONFORT \n\nAnnée: 30/05/2011\nChevaux din : 143\nChevaux fiscaux : 08\n\n- Boite de vitesse manuelle 6 rapports\n\nOPTIONS ET ÉQUIPEMENTS :\n\nExtérieur :\n\n- Barre de toit\n- Rétroviseur électrique\n- Toit panoramique ouvrant\n- phares antibrouillards\n- Jantes alu\n- Peinture métallisé\n\nIntérieur et confort :\n\n- Start Stop\n- Ecran GPS\n- Bluetooth\n- Mode de conduite eco pro\n- 4 Vitres électriques\n- Ecran ordinateur de bord\n- Autoradio multimédia CD MP3\n- Accoudoir central\n- Commande au volant\n- Volant réglable en hauteur et profondeur\n- Prise 12v\n- Port auxiliaire\n- Climatisation automatique bi-zones\n- Essuie glace automatique\n- Allumage feux automatiques\n\nSécurité :\n\n- Radar de stationnement AR\n- Aide au stationnement arrière\n- Aide au freinage d'urgence\n- Direction assistée\n- Température extérieure\n- Fermeture centralisée\n- Fixation isofix\n- ABS\n- ESP (Anti patinage)\n- Phares antibrouillard\n- Régulateur de vitesse \n- Limiteur de vitesse\n\n** Essai sur RDV uniquement\nPrix affiché hors carte grise **\n\nTOUT NOS VÉHICULES SONT VENDUS AVEC UNE GARANTIE 6 MOIS\n\n-POSSIBILITÉS D'EXTENSIONS DE 6 A 60 MOIS*:\n-MOTEUR, BOITE, PONT, TURBO, CIRCUIT DE\nREFROIDISSEMENT, DIRECTION,\nSÉCURITÉ, FREINAGE...*\n-AVEC ASSISTANCE DÉPANNAGE 24H/24H 7J/7J\nDANS TOUTES\nL'EUROPE*\n\n***Notre garage est agrée par la\npréfecture pour changement de votre carte\ngrise plus plaques d'immatriculation.***\n\n(Disponible entre 4-5 jours à domicile en recommandé)\n\nReprise, et extension de garantie possible ...\nN’hésitez pas à nous contactez pour plus de renseignements\n\nHORAIRE D'OUVERTURE\n\nDU LUNDI AU SAMEDI\nde 9h00 a 12h00 et de 14h00 A 19h00\n\n7 RUE DE L'INDUSTRIE\n68310 WITTELSHEIM",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3065166388",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        9990
+      ],
+      "price_cents": 999000,
+      "price_eur": 9990.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:56:06",
+      "first_publication_at": "2026-12-01T21:56:06Z",
+      "index_date": "2026-12-01 21:56:06",
+      "index_at": "2026-12-01T21:56:06Z",
+      "expiration_date": "2027-01-30 21:56:06",
+      "expiration_at": "2027-01-30T21:56:06Z",
+      "has_phone": true,
+      "favorites": null,
+      "images": {
+        "nb_images": 4,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/07/b5/f507b53ca98cad5e9700f9c972e509d17b02f2f0.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/07/b5/f507b53ca98cad5e9700f9c972e509d17b02f2f0.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/07/b5/f507b53ca98cad5e9700f9c972e509d17b02f2f0.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/05/bf/13/05bf13e549323e6919cbda621a25467f3e1397fc.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/b1/f4/5fb1f4c1e7d616af0332ef6fe6a2b908b609addc.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/18/45/0f/18450f9a3bfad36f8aa2543a058f46c9df1aa88e.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/07/b5/f507b53ca98cad5e9700f9c972e509d17b02f2f0.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/05/bf/13/05bf13e549323e6919cbda621a25467f3e1397fc.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/b1/f4/5fb1f4c1e7d616af0332ef6fe6a2b908b609addc.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/18/45/0f/18450f9a3bfad36f8aa2543a058f46c9df1aa88e.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/07/b5/f507b53ca98cad5e9700f9c972e509d17b02f2f0.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/05/bf/13/05bf13e549323e6919cbda621a25467f3e1397fc.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/b1/f4/5fb1f4c1e7d616af0332ef6fe6a2b908b609addc.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/18/45/0f/18450f9a3bfad36f8aa2543a058f46c9df1aa88e.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "activity_sector",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Bmw",
+          "value_label": "Bmw",
+          "values": [
+            "Bmw"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "X1",
+          "value_label": "X1",
+          "values": [
+            "X1",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "BMW",
+          "value_label": "BMW",
+          "values": [
+            "BMW"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "BMW_X1",
+          "value_label": "X1",
+          "values": [
+            "BMW_X1",
+            "BMW_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2011",
+          "value_label": "2011",
+          "values": [
+            "2011"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "149566",
+          "value_label": "149566 km",
+          "values": [
+            "149566"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "2",
+          "value_label": "Diesel",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "BMW_X1_Confort",
+          "value_label": "Confort",
+          "values": [
+            "BMW_X1_Confort",
+            "BMW_model_all_finition_all",
+            "BMW_X1_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "X1 sDrive18d 143ch Confort",
+          "value_label": "X1 sDrive18d 143ch Confort",
+          "values": [
+            "X1 sDrive18d 143ch Confort"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "false",
+          "value_label": "Non",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "05/2011",
+          "value_label": "05/2011",
+          "values": [
+            "05/2011"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "4x4",
+          "value_label": "4x4, SUV, Crossover & Pick-up",
+          "values": [
+            "4x4"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Tissu",
+          "values": [
+            "fabric"
+          ],
+          "values_label": [
+            "Tissu"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Aide au stationnement, Barres de toit intégrées, Bluetooth, Climatisation, Essuie-glaces automatiques, Jantes en alliage, Ordinateur de bord, Phares anti-brouillard, Régulateur de vitesse, Siège arrière rabattable, Siège réglable en hauteur, Système de surveillance pression pneus (TPMS), Toit ouvrant / Toit panoramique, Vitres surteintées à l'arrière, Vitres électriques arrières, Volant réglable en hauteur, Volant réglable en profondeur",
+          "values": [
+            "parking_assistance",
+            "integrated_roof_rails",
+            "bluetooth",
+            "air_conditioning",
+            "automatic_windscreen_wipers",
+            "alloy_wheels",
+            "on_board_computer",
+            "fog_lights",
+            "cruise_control",
+            "rear_folding_seats",
+            "height_adjustable_seat",
+            "tyre_pressure_monitoring_system",
+            "sunroof_panoramic_roof",
+            "tinted_rear_windows",
+            "electric_rear_windows",
+            "height_adjustable_steering_wheel",
+            "depth_adjustable_steering_wheel"
+          ],
+          "values_label": [
+            "Aide au stationnement",
+            "Barres de toit intégrées",
+            "Bluetooth",
+            "Climatisation",
+            "Essuie-glaces automatiques",
+            "Jantes en alliage",
+            "Ordinateur de bord",
+            "Phares anti-brouillard",
+            "Régulateur de vitesse",
+            "Siège arrière rabattable",
+            "Siège réglable en hauteur",
+            "Système de surveillance pression pneus (TPMS)",
+            "Toit ouvrant / Toit panoramique",
+            "Vitres surteintées à l'arrière",
+            "Vitres électriques arrières",
+            "Volant réglable en hauteur",
+            "Volant réglable en profondeur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "gris",
+          "value_label": "Gris",
+          "values": [
+            "gris"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "8",
+          "value_label": "8 Cv",
+          "values": [
+            "8"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "143",
+          "value_label": "143 Ch",
+          "values": [
+            "143"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "car_contract",
+          "key_label": "Soumis à LOA/LLD",
+          "value": "1",
+          "value_label": "Non",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "recent_used_vehicle",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "has_visibility_option",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "store_logo",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/lbcpb1/images/d3/2d/af/d32dafe8-df63-4c20-b150-2a1b054583f2?rule=bo-thumb",
+          "value_label": "https://img.leboncoin.fr/api/v1/lbcpb1/images/d3/2d/af/d32dafe8-df63-4c20-b150-2a1b054583f2?rule=bo-thumb",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/lbcpb1/images/d3/2d/af/d32dafe8-df63-4c20-b150-2a1b054583f2?rule=bo-thumb"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "store_name",
+          "key_label": null,
+          "value": "DM AUTOS",
+          "value_label": "DM AUTOS",
+          "values": [
+            "DM AUTOS"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "online_store_id",
+          "key_label": null,
+          "value": "10026",
+          "value_label": "10026",
+          "values": [
+            "10026"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_commercial_warranty",
+          "key_label": "Garantie commerciale",
+          "value": "false",
+          "value_label": "Non",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_manufacturer_warranty",
+          "key_label": "Garantie constructeur",
+          "value": "false",
+          "value_label": "Non",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "10990",
+          "value_label": "10990",
+          "values": [
+            "10990"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "8240",
+          "value_label": "8240",
+          "values": [
+            "8240"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "9110",
+          "value_label": "9110",
+          "values": [
+            "9110"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_2_5",
+          "value_label": "Légèrement supérieur",
+          "values": [
+            "badge_key_2_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "1003011",
+          "value_label": "1003011",
+          "values": [
+            "1003011"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "spare_parts_availability",
+          "key_label": "Durée de disponibilité des pièces détachées",
+          "value": "non_renseignee",
+          "value_label": "Non renseignée",
+          "values": [
+            "non_renseignee"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "1",
+        "region_name": "Alsace",
+        "department_id": "68",
+        "department_name": "Haut-Rhin",
+        "city": "Wittelsheim",
+        "city_label": "Wittelsheim 68310",
+        "zipcode": "68310",
+        "district": null,
+        "lat": 47.79062,
+        "lng": 7.23988,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "1109ec40-b784-4093-923a-b2cfe73d3251",
+        "store_id": "41930",
+        "type": "pro",
+        "name": "DM AUTOS",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "1",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321706798,
+      "subject": "URGENT - À SAISIR - COTE 12500 Euros - Prix en ↘️ - Dacia Sandero - 12/2022 - 33000 kms - Entretien Ok - Faible Kilométrage - Économique Prix en ↘️ ✅ Excellent État ✅ Aucun Frais À Prévoir ✅ 4 Cv Fi",
+      "body": "URGENT - À SAISIR - COTE 12500 Euros - Prix en ↘️ - Dacia Sandero - 12/2022 - 33000 kms - Entretien Ok - Faible Kilométrage - Économique\n\nPrix en ↘️\n\n✅ Excellent État\n✅ Aucun Frais À Prévoir\n✅ 4 Cv Fiscaux, 5 Vitesses\n✅ 5 Places\n✅ 5 Portes\n✅ Très Bien Entretenue - Entretien à Jour\n✅ Non Fumeur\n✅ Faible Kilométrage\n\nVÉHICULE ÉCONOMIQUE :\n- Idéal Jeunes Conducteurs\n- Très Faible Consommation\n- Assurance et Carte Grise Peu Chères\n\nDISTRIBUTION À CHAINE :\n- Très Fiable\n- Aucun Remplacement à Prévoir\n\nOPTIONS et ÉQUIPEMENTS :\n- Indicateur de Changement de Vitesse\n- Stop and Start \n- Aide au Démarrage en Côte\n- Boucliers Avant et Arrière Couleur Caisse\n- Allumage Automatique des Feux\n- Vitres Avant Électriques\n- Vitres Surteintées\n- Phare de Jour LED\n- Jantes 15 Pouces\n- Empattement 260 cm\n- Enjoliveurs 15'' Elma\n- Siège Conducteur Réglable en Hauteur\n- Rétroviseur Intérieur Jour/Nuit\n\nINTÉRIEUR, CONFORT et DESIGN :\n- Banquette Rabattable 1/3 - 2/3\n- Accoudoir Central\n- Porte-Gobelets Avant\n- Rétroviseurs Extérieurs Noir Grainé\n- Sellerie Tissu Basic\n- Poignées de Portes Intérieures Noires\n- Feux de Jour à LED\n- Poignées de Portes Extérieures Noires\n- Régulateur et Limiteur de Vitesse\n\"- Roues 15\"\" avec Enjoliveurs Groomy\"\n- Peinture Blanc Glacier \n- Ordinateur de Bord\n- Volant Multifonctions\n- Volant Réglable en Hauteur et Profondeur\n- Intérieur Drap\n- Coffre 328 L\n- Chauffage avec Recyclage d'Air\n\nSÉCURITÉ :\n- Direction Assistée\n- Verrouillage Centralisé à Distance (Deux Clés)\n- Verrouillage Automatique des Portes en Roulant\n- ABS et Assistance au Freinage d'Urgence\n- ESP, VSM\n- Contrôle de Pression des Pneus\n- Système de Contrôle de Trajectoire ESC\n- Clignotants à Impulsion\n- Répétiteurs de Clignotants\n- Airbags Conducteur et Passager\n- Airbags Latéraux Rideaux et Avant Tête-Thorax Conducteur et Passager\n- Ceinture Centrale Arrière 3 Points\n- Alerte Non Bouclage des Ceintures Avant\n- Airbag Passager Déconnectable\n- Fermeture Centralisée à Distance\n- Anti-démarrage\n- Feux Antibrouillard\n- Aide au Freinage d'Urgence\n- Répartiteur Électronique de Freinage\n- Essuie-Glace Arrière\n- Système de Freinage d'Urgence Autonome à des Vitesses Interurbaines 7-170km/h\n- Rappel de Bouclage de Ceintures\n- Bouton Appel d'Urgence\n- Fixation ISOFIX pour Siège Enfant\n- Double de Clé\n\nSimilaire polo, yaris, clio, 207, 308",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321706798",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        9750
+      ],
+      "price_cents": 975000,
+      "price_eur": 9750.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:56:05",
+      "first_publication_at": "2026-12-01T21:56:05Z",
+      "index_date": "2026-12-01 21:56:05",
+      "index_at": "2026-12-01T21:56:05Z",
+      "expiration_date": "2027-01-30 21:56:05",
+      "expiration_at": "2027-01-30T21:56:05Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/bb/c4/cabbc4380f13ecabf8cf44f59bdc28805d2d241d.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/bb/c4/cabbc4380f13ecabf8cf44f59bdc28805d2d241d.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/bb/c4/cabbc4380f13ecabf8cf44f59bdc28805d2d241d.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/19/6c/1f196ccbf80b619fffb356a3b88df344d66909ef.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a8/45/1a/a8451ac23bfeb1e1acb015d04d098323a6306471.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/bb/c4/cabbc4380f13ecabf8cf44f59bdc28805d2d241d.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/19/6c/1f196ccbf80b619fffb356a3b88df344d66909ef.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a8/45/1a/a8451ac23bfeb1e1acb015d04d098323a6306471.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/bb/c4/cabbc4380f13ecabf8cf44f59bdc28805d2d241d.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/19/6c/1f196ccbf80b619fffb356a3b88df344d66909ef.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/a8/45/1a/a8451ac23bfeb1e1acb015d04d098323a6306471.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "0.98",
+          "value_label": "0.98",
+          "values": [
+            "0.98"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "69",
+          "value_label": "69",
+          "values": [
+            "69"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d903350a-acbe-5f77-a724-820d9e459df8?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d903350a-acbe-5f77-a724-820d9e459df8?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d903350a-acbe-5f77-a724-820d9e459df8?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Dacia",
+          "value_label": "Dacia",
+          "values": [
+            "Dacia"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Sandero",
+          "value_label": "Sandero",
+          "values": [
+            "Sandero",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "DACIA",
+          "value_label": "DACIA",
+          "values": [
+            "DACIA"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "DACIA_Sandero",
+          "value_label": "Sandero",
+          "values": [
+            "DACIA_Sandero",
+            "DACIA_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2022",
+          "value_label": "2022",
+          "values": [
+            "2022"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "33000",
+          "value_label": "33000 km",
+          "values": [
+            "33000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "false",
+          "value_label": "Non",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "12/2022",
+          "value_label": "12/2022",
+          "values": [
+            "12/2022"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "excellent_condition",
+          "value_label": "Excellent état (proche du neuf)",
+          "values": [
+            "excellent_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "berline",
+          "value_label": "Berline",
+          "values": [
+            "berline"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Réparations utiles déjà faites, Véhicule non fumeur",
+          "values": [
+            "useful_repairs_done",
+            "nonsmoking_vehicle"
+          ],
+          "values_label": [
+            "Réparations utiles déjà faites",
+            "Véhicule non fumeur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Allumage automatique des phares, Bluetooth, Chargeurs USB, Régulateur de vitesse, Siège arrière rabattable, Système de surveillance pression pneus (TPMS), Volant réglable en hauteur, Volant réglable en profondeur",
+          "values": [
+            "automatic_headlights",
+            "bluetooth",
+            "usb_chargers",
+            "cruise_control",
+            "rear_folding_seats",
+            "tyre_pressure_monitoring_system",
+            "height_adjustable_steering_wheel",
+            "depth_adjustable_steering_wheel"
+          ],
+          "values_label": [
+            "Allumage automatique des phares",
+            "Bluetooth",
+            "Chargeurs USB",
+            "Régulateur de vitesse",
+            "Siège arrière rabattable",
+            "Système de surveillance pression pneus (TPMS)",
+            "Volant réglable en hauteur",
+            "Volant réglable en profondeur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "blanc",
+          "value_label": "Blanc",
+          "values": [
+            "blanc"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "4",
+          "value_label": "4 Cv",
+          "values": [
+            "4"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "10500",
+          "value_label": "10500",
+          "values": [
+            "10500"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "11610",
+          "value_label": "11610",
+          "values": [
+            "11610"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_4_5",
+          "value_label": "Bonne affaire",
+          "values": [
+            "badge_key_4_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "6",
+        "region_name": "Bretagne",
+        "department_id": "56",
+        "department_name": "Morbihan",
+        "city": "Lorient",
+        "city_label": "Lorient 56100",
+        "zipcode": "56100",
+        "district": null,
+        "lat": 47.75857,
+        "lng": -3.36539,
+        "source": "address",
+        "provider": "here",
+        "is_shape": false
+      },
+      "owner": {
+        "user_id": "3dc4c6d2-538d-4f81-9f2f-e0014e78be99",
+        "store_id": "53826882",
+        "type": "private",
+        "name": "a.",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321706662,
+      "subject": "Opel Astra turbo 120 CH - j1,4 - 1 ère main - TRES FAIBLE kilométrage",
+      "body": "Je vends mon Opel Astra 1.4 Turbo de 2013, première main avec un très faible kilométrage de 54 000 km.\n- Marque : Opel\n- Modèle : Astra\n- Année : 2013\n- Kilométrage : 54 000 km\n- Motorisation : 1.4 Turbo 120 CH\n- Carburant : Essence\n- Puissance fiscale : 6 Cv\n- Boîte de vitesses : Manuelle\n- Finition : Edition Plus\n- Type de véhicule : Berline\n- Nombre de portes : 5\n- Nombre de sièges : 5\n- Couleur : Gris métallisé\n- Crit'Air : 1\n- Contrôle technique : Valide jusqu'en 11/2028\n- Historique : 1ère main, aucune importation\n- Carrosserie impeccable \nN'hésitez pas à me contacter pour plus d'informations.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321706662",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        10500
+      ],
+      "price_cents": 1050000,
+      "price_eur": 10500.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:55:55",
+      "first_publication_at": "2026-12-01T21:55:55Z",
+      "index_date": "2026-12-01 21:55:55",
+      "index_at": "2026-12-01T21:55:55Z",
+      "expiration_date": "2027-01-30 21:55:55",
+      "expiration_at": "2027-01-30T21:55:55Z",
+      "has_phone": true,
+      "favorites": null,
+      "images": {
+        "nb_images": 1,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/c4/34/26c4343d0503b6d9c6dff4ee62a5445387f8f63c.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/c4/34/26c4343d0503b6d9c6dff4ee62a5445387f8f63c.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/c4/34/26c4343d0503b6d9c6dff4ee62a5445387f8f63c.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/c4/34/26c4343d0503b6d9c6dff4ee62a5445387f8f63c.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/c4/34/26c4343d0503b6d9c6dff4ee62a5445387f8f63c.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/82a6af24-3b70-5432-9979-00329ee9820b?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/82a6af24-3b70-5432-9979-00329ee9820b?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/82a6af24-3b70-5432-9979-00329ee9820b?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Opel",
+          "value_label": "Opel",
+          "values": [
+            "Opel"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Astra",
+          "value_label": "Astra",
+          "values": [
+            "Astra",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "OPEL",
+          "value_label": "OPEL",
+          "values": [
+            "OPEL"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "OPEL_Astra",
+          "value_label": "Astra",
+          "values": [
+            "OPEL_Astra",
+            "OPEL_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2013",
+          "value_label": "2013",
+          "values": [
+            "2013"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "54000",
+          "value_label": "54000 km",
+          "values": [
+            "54000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "OPEL_Astra_Edition Plus",
+          "value_label": "Edition Plus",
+          "values": [
+            "OPEL_Astra_Edition Plus",
+            "OPEL_model_all_finition_all",
+            "OPEL_Astra_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "Astra 1.4 Turbo 120ch Edition Plus Start&Stop",
+          "value_label": "Astra 1.4 Turbo 120ch Edition Plus Start&Stop",
+          "values": [
+            "Astra 1.4 Turbo 120ch Edition Plus Start&Stop"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "true",
+          "value_label": "Oui",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_a",
+          "key_label": "Date de fin de validité du contrôle technique",
+          "value": "2028",
+          "value_label": "2028",
+          "values": [
+            "2028"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "12/2013",
+          "value_label": "12/2013",
+          "values": [
+            "12/2013"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "berline",
+          "value_label": "Berline",
+          "values": [
+            "berline"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Tissu",
+          "values": [
+            "fabric"
+          ],
+          "values_label": [
+            "Tissu"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_history",
+          "key_label": "Historique du véhicule",
+          "value": "",
+          "value_label": "Première main",
+          "values": [
+            "first_hand_vehicle"
+          ],
+          "values_label": [
+            "Première main"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Carnet d'entretien disponible, Factures disponibles, Véhicule non fumeur, Réparations utiles déjà faites",
+          "values": [
+            "maintenance_booklet_available",
+            "available_invoices",
+            "nonsmoking_vehicle",
+            "useful_repairs_done"
+          ],
+          "values_label": [
+            "Carnet d'entretien disponible",
+            "Factures disponibles",
+            "Véhicule non fumeur",
+            "Réparations utiles déjà faites"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Climatisation, Ordinateur de bord, Phares anti-brouillard, Radio numérique DAB, Siège arrière rabattable",
+          "values": [
+            "air_conditioning",
+            "on_board_computer",
+            "fog_lights",
+            "dab_digital_radio",
+            "rear_folding_seats"
+          ],
+          "values_label": [
+            "Climatisation",
+            "Ordinateur de bord",
+            "Phares anti-brouillard",
+            "Radio numérique DAB",
+            "Siège arrière rabattable"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "gris",
+          "value_label": "Gris",
+          "values": [
+            "gris"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_euro_emissions_standard",
+          "key_label": "Classe d'émission",
+          "value": "euro1",
+          "value_label": "Euro 1",
+          "values": [
+            "euro1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "critair",
+          "key_label": "Crit'Air",
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "6",
+          "value_label": "6 Cv",
+          "values": [
+            "6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "120",
+          "value_label": "120 Ch",
+          "values": [
+            "120"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "essential",
+          "value_label": "essential",
+          "values": [
+            "essential"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "6330",
+          "value_label": "6330",
+          "values": [
+            "6330"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "7000",
+          "value_label": "7000",
+          "values": [
+            "7000"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_0_5",
+          "value_label": "Estimation indisponible",
+          "values": [
+            "badge_key_0_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_report_public_url",
+          "key_label": null,
+          "value": "https://autoviza.fr/report/report?uid=4eca31d7-d474-416a-bf63-bab3ed3432b6",
+          "value_label": "https://autoviza.fr/report/report?uid=4eca31d7-d474-416a-bf63-bab3ed3432b6",
+          "values": [
+            "https://autoviza.fr/report/report?uid=4eca31d7-d474-416a-bf63-bab3ed3432b6"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_critair",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_owners",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_expertises",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_special_uses",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_atypical_operations",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_importations",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "1168050",
+          "value_label": "1168050",
+          "values": [
+            "1168050"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "8",
+        "region_name": "Champagne-Ardenne",
+        "department_id": "51",
+        "department_name": "Marne",
+        "city": "Ay-Champagne",
+        "city_label": "Ay-Champagne 51160",
+        "zipcode": "51160",
+        "district": null,
+        "lat": 49.05222,
+        "lng": 4.01045,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "24c127b2-d934-4eb4-b2d5-59e0fda82784",
+        "store_id": "90459903",
+        "type": "private",
+        "name": "FLO",
+        "siren": null,
+        "no_salesmen": false,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321706382,
+      "subject": "Peugeot 2008 gt Line",
+      "body": "Distribution effectuée à 90 000 kilomètre.  Plus d’info me contacter. \n\nRien à signaler sur le véhicule. Il roule parfaitement.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321706382",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        10200
+      ],
+      "price_cents": 1020000,
+      "price_eur": 10200.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:55:13",
+      "first_publication_at": "2026-12-01T21:55:13Z",
+      "index_date": "2026-12-01 21:55:13",
+      "index_at": "2026-12-01T21:55:13Z",
+      "expiration_date": "2027-01-30 21:55:13",
+      "expiration_at": "2027-01-30T21:55:13Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/b0/59/ba/b059ba6b16a6aba66bb0d9a2b67cef6a4f8f45ff.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/b0/59/ba/b059ba6b16a6aba66bb0d9a2b67cef6a4f8f45ff.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b0/59/ba/b059ba6b16a6aba66bb0d9a2b67cef6a4f8f45ff.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c8/8d/62/c88d62833c79840b239271f719e65d09016cf0d2.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/ff/9f/9eff9f3986918b2a9c273be2c2f43f108735de4d.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b0/59/ba/b059ba6b16a6aba66bb0d9a2b67cef6a4f8f45ff.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c8/8d/62/c88d62833c79840b239271f719e65d09016cf0d2.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/ff/9f/9eff9f3986918b2a9c273be2c2f43f108735de4d.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/b0/59/ba/b059ba6b16a6aba66bb0d9a2b67cef6a4f8f45ff.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c8/8d/62/c88d62833c79840b239271f719e65d09016cf0d2.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/ff/9f/9eff9f3986918b2a9c273be2c2f43f108735de4d.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "0.98",
+          "value_label": "0.98",
+          "values": [
+            "0.98"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "9",
+          "value_label": "9",
+          "values": [
+            "9"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d25b24f2-609a-5958-baaf-cab284368fed?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d25b24f2-609a-5958-baaf-cab284368fed?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d25b24f2-609a-5958-baaf-cab284368fed?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Peugeot",
+          "value_label": "Peugeot",
+          "values": [
+            "Peugeot"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "2008",
+          "value_label": "2008",
+          "values": [
+            "2008",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "PEUGEOT",
+          "value_label": "PEUGEOT",
+          "values": [
+            "PEUGEOT"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "PEUGEOT_2008",
+          "value_label": "2008",
+          "values": [
+            "PEUGEOT_2008",
+            "PEUGEOT_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2019",
+          "value_label": "2019",
+          "values": [
+            "2019"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "121000",
+          "value_label": "121000 km",
+          "values": [
+            "121000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "PEUGEOT_2008_GT Line",
+          "value_label": "GT Line",
+          "values": [
+            "PEUGEOT_2008_GT Line",
+            "PEUGEOT_model_all_finition_all",
+            "PEUGEOT_2008_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "2008 1.2 PureTech 130ch S&S GT Line",
+          "value_label": "2008 1.2 PureTech 130ch S&S GT Line",
+          "values": [
+            "2008 1.2 PureTech 130ch S&S GT Line"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "12/2019",
+          "value_label": "12/2019",
+          "values": [
+            "12/2019"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "4x4",
+          "value_label": "4x4, SUV, Crossover & Pick-up",
+          "values": [
+            "4x4"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "orange",
+          "value_label": "Orange",
+          "values": [
+            "orange"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "6",
+          "value_label": "6 Cv",
+          "values": [
+            "6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "130",
+          "value_label": "130 Ch",
+          "values": [
+            "130"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "optimumv2",
+          "value_label": "optimumv2",
+          "values": [
+            "optimumv2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "7890",
+          "value_label": "7890",
+          "values": [
+            "7890"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "8720",
+          "value_label": "8720",
+          "values": [
+            "8720"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_1_5",
+          "value_label": "Au-dessus du marché",
+          "values": [
+            "badge_key_1_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "2165543",
+          "value_label": "2165543",
+          "values": [
+            "2165543"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "8",
+        "region_name": "Champagne-Ardenne",
+        "department_id": "51",
+        "department_name": "Marne",
+        "city": "Pontfaverger-Moronvilliers",
+        "city_label": "Pontfaverger-Moronvilliers 51490",
+        "zipcode": "51490",
+        "district": null,
+        "lat": 49.29683,
+        "lng": 4.32139,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "a741147c-b93c-4f84-94cb-f5539ca519ae",
+        "store_id": "20219739",
+        "type": "private",
+        "name": "stev",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3320817045,
+      "subject": "àendre – nissan micra n-sport 100 ch – automatique – première main",
+      "body": "À VENDRE – NISSAN MICRA N-SPORT 100 CH – AUTOMATIQUE – PREMIÈRE MAIN\nJe vends ma Nissan Micra, finition N-Sport, avec boîte automatique. Véhicule au look sportif, agréable à conduire, idéal pour les déplacements quotidiens en Martinique.\nCaractéristiques :\nAnnée : juin 2020\nKilométrage : 112 000 km\nMotorisation : 1.0 essence – 100 ch\nBoîte de vitesses automatique\nFinition N-Sport\nPremière main\nPuissance fiscale : 5 CV\n5 portes – 5 places\nNorme Euro 6\nVéhicule alliant confort, dynamisme et design sportif.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320817045",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        10500
+      ],
+      "price_cents": 1050000,
+      "price_eur": 10500.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-30 14:42:26",
+      "first_publication_at": "2026-11-30T14:42:26Z",
+      "index_date": "2026-12-01 21:54:35",
+      "index_at": "2026-12-01T21:54:35Z",
+      "expiration_date": "2027-01-29 14:42:26",
+      "expiration_at": "2027-01-29T14:42:26Z",
+      "has_phone": true,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/92/c1/f992c10815bc170f5fe054c040c4ab3a273b88ef.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/92/c1/f992c10815bc170f5fe054c040c4ab3a273b88ef.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/92/c1/f992c10815bc170f5fe054c040c4ab3a273b88ef.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/4e/0a/6c/4e0a6c9b96f7bee4e401af4cedcb9c314c6f24d6.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/bc/30/7dbc309e88667d1a8c3aa8959a81f85a7c16f182.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/92/c1/f992c10815bc170f5fe054c040c4ab3a273b88ef.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/4e/0a/6c/4e0a6c9b96f7bee4e401af4cedcb9c314c6f24d6.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/bc/30/7dbc309e88667d1a8c3aa8959a81f85a7c16f182.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/92/c1/f992c10815bc170f5fe054c040c4ab3a273b88ef.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/4e/0a/6c/4e0a6c9b96f7bee4e401af4cedcb9c314c6f24d6.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/bc/30/7dbc309e88667d1a8c3aa8959a81f85a7c16f182.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/39b65b12-28f1-55b3-a6ec-c01070acd726?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/39b65b12-28f1-55b3-a6ec-c01070acd726?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/39b65b12-28f1-55b3-a6ec-c01070acd726?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Nissan",
+          "value_label": "Nissan",
+          "values": [
+            "Nissan"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Micra",
+          "value_label": "Micra",
+          "values": [
+            "Micra",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "NISSAN",
+          "value_label": "NISSAN",
+          "values": [
+            "NISSAN"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "NISSAN_Micra",
+          "value_label": "Micra",
+          "values": [
+            "NISSAN_Micra",
+            "NISSAN_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2020",
+          "value_label": "2020",
+          "values": [
+            "2020"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "112000",
+          "value_label": "112000 km",
+          "values": [
+            "112000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "2",
+          "value_label": "Automatique",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "NISSAN_Micra_N-Sport",
+          "value_label": "N-Sport",
+          "values": [
+            "NISSAN_Micra_N-Sport",
+            "NISSAN_model_all_finition_all",
+            "NISSAN_Micra_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "N-Sport_Micra 1.0 IG-T 100ch N-Sport Xtronic",
+          "value_label": "N-Sport_Micra 1.0 IG-T 100ch N-Sport Xtronic",
+          "values": [
+            "N-Sport_Micra 1.0 IG-T 100ch N-Sport Xtronic"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "06/2020",
+          "value_label": "06/2020",
+          "values": [
+            "06/2020"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "normal_wear_and_tear",
+          "value_label": "Traces d’usure normales",
+          "values": [
+            "normal_wear_and_tear"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "berline",
+          "value_label": "Berline",
+          "values": [
+            "berline"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Cuir partiel",
+          "values": [
+            "partial_leather"
+          ],
+          "values_label": [
+            "Cuir partiel"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_history",
+          "key_label": "Historique du véhicule",
+          "value": "",
+          "value_label": "Première main",
+          "values": [
+            "first_hand_vehicle"
+          ],
+          "values_label": [
+            "Première main"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Allumage automatique des phares, Apple CarPlay / Android Auto, Bluetooth, Caméra de recul, Chargeurs USB, Climatisation, Essuie-glaces automatiques, Phares anti-brouillard, Régulateur de vitesse, Vitres surteintées à l'arrière",
+          "values": [
+            "automatic_headlights",
+            "apple_carplay_android_auto",
+            "bluetooth",
+            "rearview_camera",
+            "usb_chargers",
+            "air_conditioning",
+            "automatic_windscreen_wipers",
+            "fog_lights",
+            "cruise_control",
+            "tinted_rear_windows"
+          ],
+          "values_label": [
+            "Allumage automatique des phares",
+            "Apple CarPlay / Android Auto",
+            "Bluetooth",
+            "Caméra de recul",
+            "Chargeurs USB",
+            "Climatisation",
+            "Essuie-glaces automatiques",
+            "Phares anti-brouillard",
+            "Régulateur de vitesse",
+            "Vitres surteintées à l'arrière"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "gris",
+          "value_label": "Gris",
+          "values": [
+            "gris"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "critair",
+          "key_label": "Crit'Air",
+          "value": "6",
+          "value_label": "Non classé",
+          "values": [
+            "6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "5",
+          "value_label": "5 Cv",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "100",
+          "value_label": "100 Ch",
+          "values": [
+            "100"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "10900",
+          "value_label": "10900",
+          "values": [
+            "10900"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "9400",
+          "value_label": "9400",
+          "values": [
+            "9400"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "10390",
+          "value_label": "10390",
+          "values": [
+            "10390"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_2_5",
+          "value_label": "Légèrement supérieur",
+          "values": [
+            "badge_key_2_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "2072205",
+          "value_label": "2072205",
+          "values": [
+            "2072205"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "24",
+        "region_name": "Martinique",
+        "department_id": "0",
+        "department_name": null,
+        "city": "Les Trois-Îlets",
+        "city_label": "Les Trois-Îlets 97229",
+        "zipcode": "97229",
+        "district": null,
+        "lat": 14.53907,
+        "lng": -61.03568,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "b4b5a036-8323-4d35-9d29-c1832e2647a3",
+        "store_id": "9989373",
+        "type": "private",
+        "name": "julienprisset",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3320854020,
+      "subject": "Peugeot 5008",
+      "body": "Je vend le véhicule de ma femme qui est nounou .. le véhicule roule très peu .\nIl est en très bon état .",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320854020",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        7400
+      ],
+      "price_cents": 740000,
+      "price_eur": 7400.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-11-30 15:34:22",
+      "first_publication_at": "2026-11-30T15:34:22Z",
+      "index_date": "2026-12-01 21:54:33",
+      "index_at": "2026-12-01T21:54:33Z",
+      "expiration_date": "2027-01-29 15:34:22",
+      "expiration_at": "2027-01-29T15:34:22Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/76/f4/0176f45ff46d92ea11849240d40577ff47d17dce.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/76/f4/0176f45ff46d92ea11849240d40577ff47d17dce.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/76/f4/0176f45ff46d92ea11849240d40577ff47d17dce.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/cc/65/99/cc659950bc79c2ce80719d8ca17f36fb1bc41d8e.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1a/ae/1f/1aae1f9eb999823a89d37a6bf52920b07e251ce4.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/76/f4/0176f45ff46d92ea11849240d40577ff47d17dce.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/cc/65/99/cc659950bc79c2ce80719d8ca17f36fb1bc41d8e.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1a/ae/1f/1aae1f9eb999823a89d37a6bf52920b07e251ce4.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/76/f4/0176f45ff46d92ea11849240d40577ff47d17dce.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/cc/65/99/cc659950bc79c2ce80719d8ca17f36fb1bc41d8e.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1a/ae/1f/1aae1f9eb999823a89d37a6bf52920b07e251ce4.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "4",
+          "value_label": "4",
+          "values": [
+            "4"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d85760ca-0ac4-59a3-b45d-a976bac16447?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d85760ca-0ac4-59a3-b45d-a976bac16447?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d85760ca-0ac4-59a3-b45d-a976bac16447?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Peugeot",
+          "value_label": "Peugeot",
+          "values": [
+            "Peugeot"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "5008",
+          "value_label": "5008",
+          "values": [
+            "5008",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "PEUGEOT",
+          "value_label": "PEUGEOT",
+          "values": [
+            "PEUGEOT"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "PEUGEOT_5008",
+          "value_label": "5008",
+          "values": [
+            "PEUGEOT_5008",
+            "PEUGEOT_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2012",
+          "value_label": "2012",
+          "values": [
+            "2012"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "135500",
+          "value_label": "135500 km",
+          "values": [
+            "135500"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "2",
+          "value_label": "Diesel",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "999999",
+          "value_label": "7 ou plus",
+          "values": [
+            "999999"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "PEUGEOT_5008_Active",
+          "value_label": "Active",
+          "values": [
+            "PEUGEOT_5008_Active",
+            "PEUGEOT_model_all_finition_all",
+            "PEUGEOT_5008_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "5008 1.6 HDi112 FAP Active 7pl",
+          "value_label": "5008 1.6 HDi112 FAP Active 7pl",
+          "values": [
+            "5008 1.6 HDi112 FAP Active 7pl"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "10/2012",
+          "value_label": "10/2012",
+          "values": [
+            "10/2012"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Tissu",
+          "values": [
+            "fabric"
+          ],
+          "values_label": [
+            "Tissu"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Factures disponibles",
+          "values": [
+            "available_invoices"
+          ],
+          "values_label": [
+            "Factures disponibles"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "gris",
+          "value_label": "Gris",
+          "values": [
+            "gris"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "6",
+          "value_label": "6 Cv",
+          "values": [
+            "6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "115",
+          "value_label": "115 Ch",
+          "values": [
+            "115"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "essential",
+          "value_label": "essential",
+          "values": [
+            "essential"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "old_price",
+          "key_label": null,
+          "value": "7800",
+          "value_label": "7800",
+          "values": [
+            "7800"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "7960",
+          "value_label": "7960",
+          "values": [
+            "7960"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "8800",
+          "value_label": "8800",
+          "values": [
+            "8800"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_4_5",
+          "value_label": "Bonne affaire",
+          "values": [
+            "badge_key_4_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "1066740",
+          "value_label": "1066740",
+          "values": [
+            "1066740"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "22",
+        "region_name": "Rhône-Alpes",
+        "department_id": "69",
+        "department_name": "Rhône",
+        "city": "Belleville-en-Beaujolais",
+        "city_label": "Belleville-en-Beaujolais 69220",
+        "zipcode": "69220",
+        "district": null,
+        "lat": 46.1114,
+        "lng": 4.73455,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "f5d32f1d-04a6-4b6f-9e60-596cecf0bf1d",
+        "store_id": "12897684",
+        "type": "private",
+        "name": "Saban",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321706007,
+      "subject": "Sandero 3 TCE 90",
+      "body": "Vends dacia Sandero 3 confort 90ch\nBatterie neuve\n4 pneus neufs\nDisques et plaquettes changées il y a 15000km\nRévision en date du 26.11\nCt vierge en date du 01.12\nDort au garage \nVéhicule non fumeur \njamais accidentée...\nAucun frais à  prévoir avant 30000km ou 2 ans\nPossibilité de fournir 4 roues hiver\nDispo si vous avez des questions...",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321706007",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        10490
+      ],
+      "price_cents": 1049000,
+      "price_eur": 10490.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:54:23",
+      "first_publication_at": "2026-12-01T21:54:23Z",
+      "index_date": "2026-12-01 21:54:23",
+      "index_at": "2026-12-01T21:54:23Z",
+      "expiration_date": "2027-01-30 21:54:23",
+      "expiration_at": "2027-01-30T21:54:23Z",
+      "has_phone": true,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/9a/ce/ed9ace106ff4737ae72c9df974e7178b83c2f0dd.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/9a/ce/ed9ace106ff4737ae72c9df974e7178b83c2f0dd.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/9a/ce/ed9ace106ff4737ae72c9df974e7178b83c2f0dd.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c5/6e/7e/c56e7ecae99f51ba9770e64a5be31952e02fb2c9.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/17/0f/1f170faa55afad80e17953bb590b60782e4ede81.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/9a/ce/ed9ace106ff4737ae72c9df974e7178b83c2f0dd.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c5/6e/7e/c56e7ecae99f51ba9770e64a5be31952e02fb2c9.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/17/0f/1f170faa55afad80e17953bb590b60782e4ede81.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/9a/ce/ed9ace106ff4737ae72c9df974e7178b83c2f0dd.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c5/6e/7e/c56e7ecae99f51ba9770e64a5be31952e02fb2c9.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/1f/17/0f/1f170faa55afad80e17953bb590b60782e4ede81.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "0.98",
+          "value_label": "0.98",
+          "values": [
+            "0.98"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "65",
+          "value_label": "65",
+          "values": [
+            "65"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/96b20344-9d61-5efe-9275-4acd059ceb5a?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/96b20344-9d61-5efe-9275-4acd059ceb5a?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/96b20344-9d61-5efe-9275-4acd059ceb5a?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Dacia",
+          "value_label": "Dacia",
+          "values": [
+            "Dacia"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Sandero",
+          "value_label": "Sandero",
+          "values": [
+            "Sandero",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "DACIA",
+          "value_label": "DACIA",
+          "values": [
+            "DACIA"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "DACIA_Sandero",
+          "value_label": "Sandero",
+          "values": [
+            "DACIA_Sandero",
+            "DACIA_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2021",
+          "value_label": "2021",
+          "values": [
+            "2021"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "66000",
+          "value_label": "66000 km",
+          "values": [
+            "66000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_finition",
+          "key_label": "Finition Constructeur",
+          "value": "DACIA_Sandero_Confort",
+          "value_label": "Confort",
+          "values": [
+            "DACIA_Sandero_Confort",
+            "DACIA_model_all_finition_all",
+            "DACIA_Sandero_finition_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_version",
+          "key_label": "Version Constructeur",
+          "value": "Confort_Sandero 1.0 TCe 90ch Confort -22",
+          "value_label": "Confort_Sandero 1.0 TCe 90ch Confort -22",
+          "values": [
+            "Confort_Sandero 1.0 TCe 90ch Confort -22"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "true",
+          "value_label": "Oui",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_a",
+          "key_label": "Date de fin de validité du contrôle technique",
+          "value": "2028",
+          "value_label": "2028",
+          "values": [
+            "2028"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "01/2021",
+          "value_label": "01/2021",
+          "values": [
+            "01/2021"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "excellent_condition",
+          "value_label": "Excellent état (proche du neuf)",
+          "values": [
+            "excellent_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "berline",
+          "value_label": "Berline",
+          "values": [
+            "berline"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Tissu",
+          "values": [
+            "fabric"
+          ],
+          "values_label": [
+            "Tissu"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Factures disponibles",
+          "values": [
+            "available_invoices"
+          ],
+          "values_label": [
+            "Factures disponibles"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "Aide au stationnement, Allumage automatique des phares, Apple CarPlay / Android Auto, Bluetooth, Caméra de recul, Chargeurs USB, Climatisation, Ordinateur de bord, Phares anti-brouillard, Radio numérique DAB, Roue de secours, Régulateur de vitesse, Rétroviseurs dégivrants, Siège arrière rabattable, Système de surveillance pression pneus (TPMS), Volant réglable en profondeur",
+          "values": [
+            "parking_assistance",
+            "automatic_headlights",
+            "apple_carplay_android_auto",
+            "bluetooth",
+            "rearview_camera",
+            "usb_chargers",
+            "air_conditioning",
+            "on_board_computer",
+            "fog_lights",
+            "dab_digital_radio",
+            "spare_wheel",
+            "cruise_control",
+            "heated_mirrors",
+            "rear_folding_seats",
+            "tyre_pressure_monitoring_system",
+            "depth_adjustable_steering_wheel"
+          ],
+          "values_label": [
+            "Aide au stationnement",
+            "Allumage automatique des phares",
+            "Apple CarPlay / Android Auto",
+            "Bluetooth",
+            "Caméra de recul",
+            "Chargeurs USB",
+            "Climatisation",
+            "Ordinateur de bord",
+            "Phares anti-brouillard",
+            "Radio numérique DAB",
+            "Roue de secours",
+            "Régulateur de vitesse",
+            "Rétroviseurs dégivrants",
+            "Siège arrière rabattable",
+            "Système de surveillance pression pneus (TPMS)",
+            "Volant réglable en profondeur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "bleu",
+          "value_label": "Bleu",
+          "values": [
+            "bleu"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_euro_emissions_standard",
+          "key_label": "Classe d'émission",
+          "value": "euro6",
+          "value_label": "Euro 6",
+          "values": [
+            "euro6"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "critair",
+          "key_label": "Crit'Air",
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "5",
+          "value_label": "5 Cv",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "90",
+          "value_label": "90 Ch",
+          "values": [
+            "90"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "ad_warranty_type",
+          "key_label": null,
+          "value": "optimumv2",
+          "value_label": "optimumv2",
+          "values": [
+            "optimumv2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_min",
+          "key_label": null,
+          "value": "9120",
+          "value_label": "9120",
+          "values": [
+            "9120"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_max",
+          "key_label": null,
+          "value": "10070",
+          "value_label": "10070",
+          "values": [
+            "10070"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "car_price_positioning",
+          "key_label": null,
+          "value": "badge_key_2_5",
+          "value_label": "Légèrement supérieur",
+          "values": [
+            "badge_key_2_5"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_report_public_url",
+          "key_label": null,
+          "value": "https://autoviza.fr/report/report?uid=e72d6a0a-71be-4270-8226-ac78a5541cd1",
+          "value_label": "https://autoviza.fr/report/report?uid=e72d6a0a-71be-4270-8226-ac78a5541cd1",
+          "values": [
+            "https://autoviza.fr/report/report?uid=e72d6a0a-71be-4270-8226-ac78a5541cd1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_critair",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_owners",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_expertises",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_special_uses",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_atypical_operations",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_importations",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "argus_object_id",
+          "key_label": null,
+          "value": "2537356",
+          "value_label": "2537356",
+          "values": [
+            "2537356"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "15",
+        "region_name": "Lorraine",
+        "department_id": "57",
+        "department_name": "Moselle",
+        "city": "Sarreguemines",
+        "city_label": "Sarreguemines 57200",
+        "zipcode": "57200",
+        "district": null,
+        "lat": 49.10824,
+        "lng": 7.0706,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "e47fce33-05e9-45d3-8292-c6bf7ed31f5a",
+        "store_id": "8770479",
+        "type": "private",
+        "name": "thiel",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    },
+    {
+      "list_id": 3321705870,
+      "subject": "OPEL INSIGNA OPC 4x4 325cv série spéciale \"Unlimited\" C.T. O.K",
+      "body": "Passionné d'Opel je revends mon Insignia qui pour l'époque avait beaucoup d'options\nEn résumé pour le pack de l'époque (liste non exhaustive évidemment) :\n\nRéglage électrique de l'assiette des phares\nTransmission Intégrale incluant Châssis Sport Flexride\nSystème automatique d'aide au démarrage en côte\nContrôle électronique de trajectoire ESP\nKit anti-crevaison et roue de secours galette\nClimatisation automatique avec système de recirculation d'air et filtre anti-pollen\nPlafonniers AV/AR à extinction automatique avec spot de lecture\nSystème antiblocage de roues (ABS électronique) et amplificateur de freinage\nTransmission Intégrale Intelligente avec différentiel AR à glissement limité\nVerrouillage centralisé et ouverture/fermeture des vitres à distance par télécommande\nVolant 3 branches en cuir OPC à méplat avec commandes autoradio et régulateur de vitesses\n\nLes plus :\nQuasiment équipée en full led intérieur et extérieur (bas de portes, éclairage tapis/pieds, plafonnier AV et AR, ect, ect) ,sauf ampoules feux AV et AR (car ne passent pas au contrôle technique).\n           (possibilité de fournir les ampoules led non homologuées).\nFiltre à air sport de la célèbre marque Pipercross lavable\nTapis avants surpiqué sur mesure avec logo OPC\nEquipée d'une Dashcam (caméra embarquée) 3 caméras :\nune AV, une dans l'habitacle et...une AR et qui filment indépendamment...mais en même temps !\nEligible à la reprogrammation e85 flexfuel (0,85cts le litre...ça fait réfléchir !).\nConsommation réelle : entre 8,6L et 10L au 100km...pour 325ch...c'est raisonnable\n Embrayage changée à l'achat de la voiture par le garage (214000 kms, sans facture).\nPossibilité d'avoir les barres de toit si ça vous intéresse.\n\nTrès rare dans cette configuration (à la base elle venait d'Allemagne) :\n\"Unlimited\"...donc vitesse Max non limitée...270km/h...chrono\n\"Pop and Bang\" activée d'origine\n\nLes moins :\nElle a quelques petits défauts esthétiques içi et là mais rien de bien méchants.\n(Photos disponibles en message privé).\nElle a quelques codes défauts au contrôle à la valise (diagnostique papier disponible) :\nP0234.\nP0299.\nP0008.\nP0411.\nCela viendrait d'après mon garagiste de la pompe à air secondaire qui est probablement défectueuse (panne connue).\nCela créé des pertes de puissance temporaires et de manière aléatoire.\nCependant le véhicule roule très bien, à précisez qu'on ne se retrouve pas non plus avec une puissance de 2 CV !\nLa pompe neuve coûte une centaine d'euros si il faut vraiment la remplacer car il arrive souvent que ce n'est qu'un problème électrique lié à la pompe( fusible, relai, fil coupé).\nLa remplaçante de mon Insignia est déjà là (encore une autre Insignia...) et je n'ai pas envie de me lancer dans la résolution de la panne.\n\nVoiture entretenue, factures disponibles depuis mon achat.\nDerniers frais :\n4 pneus neufs (Mars 2026).\nEssuie-glace Bosch neufs (Juin 2026).\nParallélisme (Juillet 2026).\n6 Bougies et 1 bobine d'allumage neuves (Aout 2026).\nVidange huile moteur + filtre à huile + filtre habitacle anti-pollens (Octobre 2026).\n\nContrôle technique O.K. de Juillet 2026 (moins de 6 mois).\n\nPrix légèrement négociable (aux vues des défauts).\nVéhicule à ne pas à mettre entre toutes les mains, donc pas de tours de manèges.\nPersonne non sérieuse s'abstenir.",
+      "brand": "leboncoin",
+      "ad_type": "offer",
+      "url": "https://www.leboncoin.fr/ad/voitures/3321705870",
+      "status": "active",
+      "category_id": "2",
+      "category_name": "Voitures",
+      "price": [
+        6275
+      ],
+      "price_cents": 627500,
+      "price_eur": 6275.0,
+      "currency": "EUR",
+      "first_publication_date": "2026-12-01 21:54:13",
+      "first_publication_at": "2026-12-01T21:54:13Z",
+      "index_date": "2026-12-01 21:54:13",
+      "index_at": "2026-12-01T21:54:13Z",
+      "expiration_date": "2027-01-30 21:54:13",
+      "expiration_at": "2027-01-30T21:54:13Z",
+      "has_phone": false,
+      "favorites": null,
+      "images": {
+        "nb_images": 3,
+        "thumb_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/bf/e4/c1bfe471f894541edb46f7ae0a98189eb5536aa7.jpg?rule=ad-thumb",
+        "small_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/bf/e4/c1bfe471f894541edb46f7ae0a98189eb5536aa7.jpg?rule=ad-small",
+        "urls": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/bf/e4/c1bfe471f894541edb46f7ae0a98189eb5536aa7.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/28/b8/e928b8e0bcb42dd3b4cada53c3be00838f0fa542.jpg?rule=ad-image",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ae/d2/87/aed287dccc2b994631d362a594828bbdefbb9206.jpg?rule=ad-image"
+        ],
+        "urls_thumb": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/bf/e4/c1bfe471f894541edb46f7ae0a98189eb5536aa7.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/28/b8/e928b8e0bcb42dd3b4cada53c3be00838f0fa542.jpg?rule=ad-thumb",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ae/d2/87/aed287dccc2b994631d362a594828bbdefbb9206.jpg?rule=ad-thumb"
+        ],
+        "urls_large": [
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/bf/e4/c1bfe471f894541edb46f7ae0a98189eb5536aa7.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/28/b8/e928b8e0bcb42dd3b4cada53c3be00838f0fa542.jpg?rule=ad-large",
+          "https://img.leboncoin.fr/api/v1/lbcpb1/images/ae/d2/87/aed287dccc2b994631d362a594828bbdefbb9206.jpg?rule=ad-large"
+        ]
+      },
+      "attributes": [
+        {
+          "key": "rating_score",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "rating_count",
+          "key_label": null,
+          "value": "200",
+          "value_label": "200",
+          "values": [
+            "200"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "profile_picture_url",
+          "key_label": null,
+          "value": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d3e50f23-04c4-5e28-a6ec-8a85d716d31b?rule=pp-small",
+          "value_label": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d3e50f23-04c4-5e28-a6ec-8a85d716d31b?rule=pp-small",
+          "values": [
+            "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default/d3e50f23-04c4-5e28-a6ec-8a85d716d31b?rule=pp-small"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "brand",
+          "key_label": "Marque",
+          "value": "Opel",
+          "value_label": "Opel",
+          "values": [
+            "Opel"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "model",
+          "key_label": "Modèle",
+          "value": "Insignia",
+          "value_label": "Insignia",
+          "values": [
+            "Insignia",
+            "model_all"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "u_car_brand",
+          "key_label": "Marque",
+          "value": "OPEL",
+          "value_label": "OPEL",
+          "values": [
+            "OPEL"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "u_car_model",
+          "key_label": "Modèle",
+          "value": "OPEL_Insignia",
+          "value_label": "Insignia",
+          "values": [
+            "OPEL_Insignia",
+            "OPEL_model_all"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "regdate",
+          "key_label": "Année modèle",
+          "value": "2010",
+          "value_label": "2010",
+          "values": [
+            "2010"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "mileage",
+          "key_label": "Kilométrage",
+          "value": "270000",
+          "value_label": "270000 km",
+          "values": [
+            "270000"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "fuel",
+          "key_label": "Énergie",
+          "value": "1",
+          "value_label": "Essence",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "gearbox",
+          "key_label": "Boîte de vitesse",
+          "value": "1",
+          "value_label": "Manuelle",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "doors",
+          "key_label": "Nombre de portes",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "seats",
+          "key_label": "Nombre de place(s)",
+          "value": "5",
+          "value_label": "5",
+          "values": [
+            "5"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_technical_inspection_valid",
+          "key_label": "Contrôle technique valide",
+          "value": "false",
+          "value_label": "Non",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "issuance_date",
+          "key_label": "Date de première mise en circulation",
+          "value": "08/2010",
+          "value_label": "08/2010",
+          "values": [
+            "08/2010"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_damage",
+          "key_label": "État du véhicule",
+          "value": "good_overall_condition",
+          "value_label": "Bon état général",
+          "values": [
+            "good_overall_condition"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_type",
+          "key_label": "Type de véhicule",
+          "value": "berline",
+          "value_label": "Berline",
+          "values": [
+            "berline"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_upholstery",
+          "key_label": "Sellerie",
+          "value": "",
+          "value_label": "Cuir partiel",
+          "values": [
+            "partial_leather"
+          ],
+          "values_label": [
+            "Cuir partiel"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_history",
+          "key_label": "Historique du véhicule",
+          "value": "",
+          "value_label": "Véhicule importé",
+          "values": [
+            "imported_vehicle"
+          ],
+          "values_label": [
+            "Véhicule importé"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_maintenance",
+          "key_label": "Entretien du véhicule",
+          "value": "",
+          "value_label": "Carnet d'entretien disponible, Factures disponibles, Véhicule non fumeur, Réparations utiles déjà faites",
+          "values": [
+            "maintenance_booklet_available",
+            "available_invoices",
+            "nonsmoking_vehicle",
+            "useful_repairs_done"
+          ],
+          "values_label": [
+            "Carnet d'entretien disponible",
+            "Factures disponibles",
+            "Véhicule non fumeur",
+            "Réparations utiles déjà faites"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicle_interior_specs",
+          "key_label": "Équipements",
+          "value": "",
+          "value_label": "4 roues motrices, Aide au stationnement, Alarme antivol, Allumage automatique des phares, Caméra de recul, Climatisation, Enregistreur de conduite (Dashcam), Essuie-glaces automatiques, Jantes en alliage, Ordinateur de bord, Roue de secours, Régulateur de vitesse, Rétroviseurs dégivrants, Siège arrière rabattable, Siège réglable en hauteur, Sièges sport, Suspension sport / adaptative, Système de navigation, Vitres électriques arrières, Volant réglable en hauteur, Volant réglable en profondeur",
+          "values": [
+            "four_wheel_drive",
+            "parking_assistance",
+            "anti_theft_alarm",
+            "automatic_headlights",
+            "rearview_camera",
+            "air_conditioning",
+            "dashcam",
+            "automatic_windscreen_wipers",
+            "alloy_wheels",
+            "on_board_computer",
+            "spare_wheel",
+            "cruise_control",
+            "heated_mirrors",
+            "rear_folding_seats",
+            "height_adjustable_seat",
+            "sport_seats",
+            "sport_suspension_adaptive",
+            "navigation_system",
+            "electric_rear_windows",
+            "height_adjustable_steering_wheel",
+            "depth_adjustable_steering_wheel"
+          ],
+          "values_label": [
+            "4 roues motrices",
+            "Aide au stationnement",
+            "Alarme antivol",
+            "Allumage automatique des phares",
+            "Caméra de recul",
+            "Climatisation",
+            "Enregistreur de conduite (Dashcam)",
+            "Essuie-glaces automatiques",
+            "Jantes en alliage",
+            "Ordinateur de bord",
+            "Roue de secours",
+            "Régulateur de vitesse",
+            "Rétroviseurs dégivrants",
+            "Siège arrière rabattable",
+            "Siège réglable en hauteur",
+            "Sièges sport",
+            "Suspension sport / adaptative",
+            "Système de navigation",
+            "Vitres électriques arrières",
+            "Volant réglable en hauteur",
+            "Volant réglable en profondeur"
+          ],
+          "generic": true
+        },
+        {
+          "key": "vehicule_color",
+          "key_label": "Couleur",
+          "value": "autre",
+          "value_label": "Autre",
+          "values": [
+            "autre"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "critair",
+          "key_label": "Crit'Air",
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horsepower",
+          "key_label": "Puissance fiscale",
+          "value": "23",
+          "value_label": "23 Cv",
+          "values": [
+            "23"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "horse_power_din",
+          "key_label": "Puissance DIN",
+          "value": "325",
+          "value_label": "325 Ch",
+          "values": [
+            "325"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_vsp",
+          "key_label": "Permis",
+          "value": "avecpermis",
+          "value_label": "Avec permis",
+          "values": [
+            "avecpermis"
+          ],
+          "values_label": [],
+          "generic": true
+        },
+        {
+          "key": "vehicle_available_payment_methods",
+          "key_label": null,
+          "value": "credit_card",
+          "value_label": "credit_card",
+          "values": [
+            "credit_card"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "is_import",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_is_eligible_p2p",
+          "key_label": null,
+          "value": "2",
+          "value_label": "2",
+          "values": [
+            "2"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_report_public_url",
+          "key_label": null,
+          "value": "https://autoviza.fr/report/report?uid=05fb28b0-9a62-432f-9af1-16bfa8f42033",
+          "value_label": "https://autoviza.fr/report/report?uid=05fb28b0-9a62-432f-9af1-16bfa8f42033",
+          "values": [
+            "https://autoviza.fr/report/report?uid=05fb28b0-9a62-432f-9af1-16bfa8f42033"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_critair",
+          "key_label": null,
+          "value": "1",
+          "value_label": "1",
+          "values": [
+            "1"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_owners",
+          "key_label": null,
+          "value": "3",
+          "value_label": "3",
+          "values": [
+            "3"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_expertises",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_special_uses",
+          "key_label": null,
+          "value": "false",
+          "value_label": "false",
+          "values": [
+            "false"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_atypical_operations",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "vehicle_history_teaser_importations",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        },
+        {
+          "key": "licence_plate_available",
+          "key_label": null,
+          "value": "true",
+          "value_label": "true",
+          "values": [
+            "true"
+          ],
+          "values_label": [],
+          "generic": false
+        }
+      ],
+      "location": {
+        "country_id": "FR",
+        "region_id": "6",
+        "region_name": "Bretagne",
+        "department_id": "56",
+        "department_name": "Morbihan",
+        "city": "Questembert",
+        "city_label": "Questembert 56230",
+        "zipcode": "56230",
+        "district": null,
+        "lat": 47.66097,
+        "lng": -2.4521,
+        "source": "city",
+        "provider": "here",
+        "is_shape": true
+      },
+      "owner": {
+        "user_id": "83ac0593-7858-4512-a656-ad3022c75fcc",
+        "store_id": "12453933",
+        "type": "private",
+        "name": "Philad",
+        "siren": null,
+        "no_salesmen": true,
+        "activity_sector": "",
+        "online_store_id": null
+      },
+      "options": {
+        "has_option": false,
+        "booster": false,
+        "photosup": false,
+        "urgent": false,
+        "gallery": false,
+        "sub_toplist": false,
+        "continuous_top_ads": false,
+        "highlight": false
+      }
+    }
+  ]
+}

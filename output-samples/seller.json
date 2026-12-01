@@ -1,0 +1,83 @@
+{
+  "seller": {
+    "user_id": "e8423e2d-e671-4d7c-86f3-d573aa02bb91",
+    "store_id": "89273683",
+    "online_store_id": "7580961",
+    "name": "SMI INVEST",
+    "account_type": "pro",
+    "registered_at": "2026-07-13T00:00:00Z",
+    "total_ads": 12,
+    "description": "",
+    "profile_picture_url": "https://img.leboncoin.fr/api/v1/tenants/9a6387a1-6259-4f2c-a887-7e67f23dd4cb/domains/20bda58f-d650-462e-a72a-a5a7ecf2bf88/buckets/21d2b0bc-e54c-4b64-a30b-89127b18b785/images/profile/pictures/default?rule=pp-extra-large",
+    "location": {
+      "country_id": null,
+      "region_id": null,
+      "region_name": null,
+      "department_id": null,
+      "department_name": null,
+      "city": null,
+      "city_label": null,
+      "zipcode": null,
+      "district": null,
+      "lat": null,
+      "lng": null,
+      "source": null,
+      "provider": null,
+      "is_shape": null
+    },
+    "badges": [
+      {
+        "type": "global",
+        "name": "Responsiveness2"
+      },
+      {
+        "type": "global",
+        "name": "VerifiedPhoneNumber"
+      }
+    ],
+    "feedback": null,
+    "reply_rate": 100.0,
+    "reply_time_text": "3 heures",
+    "presence_status": "OFFLINE",
+    "last_activity": "2026-12-01T20:00:19Z",
+    "siren": "994458420",
+    "siret": "99445842000019",
+    "activity_sector": "vehicles",
+    "website_url": "https://impulsion-automobile.fr/",
+    "opening_hours": "Du mardi au samedi de 10h à 12h et de 14h00 à 18h30",
+    "store_rating_value": 5.0,
+    "store_ratings_total": 40,
+    "store_reviews": [
+      {
+        "author_name": "Manon Cartier",
+        "rating_value": 5.0,
+        "text": "Très bonne expérience avec cette concession automobile ! Accueil chaleureux, équipe professionnelle et à l'écoute. Tout s'est parfaitement déroulé du début à la fin. Véhicule conforme à mes attentes, avec un accompagnement sérieux et transparent. Je recommande vivement cette concession pour son professionnalisme et la qualité de son service. Merci à toute l'équipe !",
+        "review_time": "2026-11-12T19:25:48Z"
+      },
+      {
+        "author_name": "gwenaelle faivre",
+        "rating_value": 5.0,
+        "text": "Très bonne concession automobile ! Personnel professionnel et a l'écoute. Je recommande !",
+        "review_time": "2026-10-29T16:43:09Z"
+      },
+      {
+        "author_name": "Tom GARBE",
+        "rating_value": 5.0,
+        "text": "Super expérience! Le patron m’a très bien accueilli et m’a directement mis en confiance. Je recommande.",
+        "review_time": "2026-10-31T18:59:07Z"
+      },
+      {
+        "author_name": "Rayan Madjid",
+        "rating_value": 5.0,
+        "text": "C'est une superbe concession, ils m'ont accompagné dans l'achat d'un véhicule personnel. Aucun problème avec le véhicule, super SAV, je recommande. Le personnel est à l'écoute.",
+        "review_time": "2026-09-30T16:24:45Z"
+      },
+      {
+        "author_name": "Anthony Nivelon",
+        "rating_value": 5.0,
+        "text": "Équipe au top et réactive. Très bien accompagné pour trouver un petit véhicule fiable à prix raisonnable. Une vraie connaissance du modèle et des conseils rassurants. Je recommande.",
+        "review_time": "2026-10-24T10:01:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "query": "Lyon",
+  "suggestions": [
+    {
+      "label": "Lyon (toute la ville)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": null,
+      "lat": 45.76248594304118,
+      "lng": 4.82856614424162
+    },
+    {
+      "label": "Lyon (69003)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69003",
+      "lat": 45.75898,
+      "lng": 4.86114
+    },
+    {
+      "label": "Lyon (69002)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69002",
+      "lat": 45.75917,
+      "lng": 4.82965
+    },
+    {
+      "label": "Lyon (69008)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69008",
+      "lat": 45.73545,
+      "lng": 4.87234
+    },
+    {
+      "label": "Lyon (69007)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69007",
+      "lat": 45.74666,
+      "lng": 4.84244
+    },
+    {
+      "label": "Lyon (69006)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69006",
+      "lat": 45.76934,
+      "lng": 4.85017
+    },
+    {
+      "label": "Lyon (69009)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69009",
+      "lat": 45.77412,
+      "lng": 4.80539
+    },
+    {
+      "label": "Lyon (69005)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69005",
+      "lat": 45.75638,
+      "lng": 4.79746
+    },
+    {
+      "label": "Lyon (69004)",
+      "location_type": "city",
+      "region_id": "22",
+      "department_id": "69",
+      "city": "Lyon",
+      "zipcode": "69004",
+      "lat": 45.77617,
+      "lng": 4.82958
+    }
+  ]
+}
