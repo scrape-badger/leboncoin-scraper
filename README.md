@@ -233,7 +233,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-cars.mjs) · [cURL](examples/curl/search-cars.sh) · [Output sample](output-samples/search-cars.json) (196 KB)
+[Node.js](examples/nodejs/search-cars.mjs) · [cURL](examples/curl/search-cars.sh) · [Output sample](output-samples/search-cars.json) (178 KB)
 
 ### Get ad details
 
@@ -299,7 +299,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/similar.mjs) · [cURL](examples/curl/similar.sh) · [Output sample](output-samples/similar.json) (159 KB)
+[Node.js](examples/nodejs/similar.mjs) · [cURL](examples/curl/similar.sh) · [Output sample](output-samples/similar.json) (246 KB)
 
 ### Get a seller profile
 
